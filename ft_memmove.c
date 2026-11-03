@@ -6,41 +6,55 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 14:20:17 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 14:47:28 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*memmove(void *dest, const void *src, size_t size)
+void	*ft_memmove(void *dest, const void *src, size_t size)
 {
-	unsigned char	n_src;
-	unsigned char	n_dest;
+	unsigned char	*n_src;
+	unsigned char	*n_dest;
 	size_t			index;
 
 	n_src = (unsigned char *)src;
 	n_dest = (unsigned char *)dest;
 	index = 0;
-	if (n_dest > n_src)
+	if (n_src < n_dest)
 	{
 		while (size > 0)
 		{
-			n_dest[size] = n_src[size];
 			size--;
+			n_dest[size] = n_src[size];
 		}
 	}
 	else
 	{
+		while (index < size)
+		{
+			n_dest[size] = n_src[size];
+			index++;
+		}
 	}
+	return (dest);
 }
+/*
+#include <stdio.h>
 
 int	main(void)
 {
-	char	target[] = "a shiny white sphere";
-	char	*p = target + 3;
-	char	*source = target;
+	char target1[] = "Hello World !";
+	char *p1 = target1 + 5;
+	char *source1 = target1;
 
-	printf("Before memmove, target is \"%s\"\n", target);
-	memmove(p, source, 5);
-	printf("After memmove, target becomes \"%s\"\n", target);
+	char target2[] = "Hello World !";
+	char *p2 = target2 + 5;
+	char *source2 = target2;
+
+	ft_memmove(p1, source1, 5);
+	memmove(p2, source2, 5);
+
+	printf("ft_memset {%s}, original memset {%s}", target1, target2);
 }
+*/
