@@ -6,27 +6,25 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 15:47:16 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 16:13:21 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 16:31:06 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	tolower(int c)
+int	ft_tolower(int c)
 {
-	unsigned char	letter;
-
-	letter = (unsigned char)c;
-	if (letter >= 'a' && letter <= 'z')
-		return (letter + 32);
-	if (letter >= 'A' && letter <= 'Z')
-		return (letter);
+	if (c >= 'A' && c <= 'Z')
+		return (c + 32);
 	return (c);
 }
+/*
+#include <ctype.h>
+#include <stdio.h>
 
 int	main(void)
 {
-	int c = '5';
-	tolower(c);
-    printf("%d", c);
+	printf("ft_tolower : {%d}\n", ft_tolower(5));
+	printf("original function {%d}", tolower(5));
 }
+*/
