@@ -3,14 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: baantoin <baantoin@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 14:44:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/02 14:44:35 by baantoin         ###   ########lyon.fr   */
+/*   Updated: 2026/11/03 14:17:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <string.h>
+
 #define LIBFT_H
-#if LIBFT_H
+#ifdef LIBFT_H
 
 #endif

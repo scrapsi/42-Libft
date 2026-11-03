@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:12:03 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/02 16:29:56 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 14:16:46 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,3 +19,14 @@ int	ft_strlen(char *str)
 		lenght++;
 	return (lenght);
 }
+/*
+#include <stdio.h>
+
+int	main(void)
+{
+	char *src;
+
+	src = "bonjour comment ca va";
+	printf("lenght : %d", ft_strlen(src));
+}
+*/

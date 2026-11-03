@@ -6,11 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:46:09 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 11:11:48 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 14:15:21 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
+#include "libft.h"
 
 void	*ft_memset(void *ptr, int value, size_t size)
 {
@@ -28,3 +28,16 @@ void	*ft_memset(void *ptr, int value, size_t size)
 	}
 	return (ptr);
 }
+/*
+#include <stdio.h>
+
+int	main(void)
+{
+	char	*src;
+	char	dest[100];
+
+	src = "bonjour comment ca va";
+	ft_memset(dest, 'x', 5);
+	printf("%s", dest);
+}
+*/
