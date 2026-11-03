@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 15:35:07 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 17:57:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ void	*ft_memmove(void *dest, const void *src, size_t size)
 	index = 0;
 	if (n_src < n_dest)
 	{
-		while (size > 0)
+		while (size)
 		{
 			size--;
 			n_dest[size] = n_src[size];
@@ -39,7 +39,7 @@ void	*ft_memmove(void *dest, const void *src, size_t size)
 	}
 	return (dest);
 }
-/*
+
 #include <stdio.h>
 
 int	main(void)
@@ -59,4 +59,3 @@ int	main(void)
 	memmove(p2, source2, 5);
 	printf("ft_memset {%s}, original memset {%s}", target1, target2);
 }
-*/
