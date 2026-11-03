@@ -6,24 +6,25 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:46:09 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/02 17:06:42 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 10:57:20 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <string.h>
 
-
-void	*ft_memset(void *ptr, int value, int size)
+void	*ft_memset(void *ptr, int value, size_t size)
 {
-    void *ptr = 
-    int index;
+	unsigned char	*n_ptr;
+	unsigned char	c;
+	size_t			index;
 
-    index = 0;
-    while(ptr[index])
-
-}
-
-int main (void)
-{
-    int array[5];
-    ft_memset(array, 0, 5);
+	n_ptr = (unsigned char *)ptr;
+	c = (unsigned char)value;
+	index = 0;
+	while (index < size)
+	{
+		n_ptr[index] = c;
+		index++;
+	}
+	return (ptr);
 }
