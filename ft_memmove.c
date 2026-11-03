@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 14:47:41 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 15:35:07 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,17 +44,19 @@ void	*ft_memmove(void *dest, const void *src, size_t size)
 
 int	main(void)
 {
-	char target1[] = "Hello World !";
-	char *p1 = target1 + 5;
-	char *source1 = target1;
+	char	target1[] = "Hello World !";
+	char	*p1;
+	char	*source1;
+	char	target2[] = "Hello World !";
+	char	*p2;
+	char	*source2;
 
-	char target2[] = "Hello World !";
-	char *p2 = target2 + 5;
-	char *source2 = target2;
-
+	p1 = target1 + 5;
+	source1 = target1;
+	p2 = target2 + 5;
+	source2 = target2;
 	ft_memmove(p1, source1, 5);
 	memmove(p2, source2, 5);
-
 	printf("ft_memset {%s}, original memset {%s}", target1, target2);
 }
 */

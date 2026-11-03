@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 14:44:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 14:17:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 15:34:11 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,7 @@
 
 #define LIBFT_H
 #ifdef LIBFT_H
+
+int	ft_strlen(const char *str);
 
 #endif

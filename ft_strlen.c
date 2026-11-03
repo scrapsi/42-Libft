@@ -6,11 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:12:03 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 14:16:46 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/03 15:34:57 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_strlen(char *str)
+int	ft_strlen(const char *str)
 {
 	int	lenght;
 
@@ -24,7 +24,7 @@ int	ft_strlen(char *str)
 
 int	main(void)
 {
-	char *src;
+	char	*src;
 
 	src = "bonjour comment ca va";
 	printf("lenght : %d", ft_strlen(src));
