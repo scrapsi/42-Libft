@@ -6,11 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:00:34 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:03:19 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:53:58 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isdigit(char c)
+int	ft_isdigit(int c)
 {
 	if (c >= '0' && c <= '9')
 		return (1);

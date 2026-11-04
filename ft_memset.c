@@ -6,27 +6,27 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:46:09 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:22:04 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:13:14 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memset(void *ptr, int value, size_t size)
+void	*ft_memset(void *s, int c, size_t n)
 {
-	unsigned char	*n_ptr;
-	unsigned char	c;
+	unsigned char	*ptr;
+	unsigned char	value;
 	size_t			index;
 
-	n_ptr = (unsigned char *)ptr;
-	c = (unsigned char)value;
+	ptr = (unsigned char *)s;
+	value = (unsigned char)c;
 	index = 0;
-	while (index < size)
+	while (index < n)
 	{
-		n_ptr[index] = c;
+		ptr[index] = value;
 		index++;
 	}
-	return (ptr);
+	return (s);
 }
 
 /* #include <stdio.h>

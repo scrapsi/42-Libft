@@ -6,25 +6,25 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 16:31:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:22:01 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:02:48 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_strchr(const char *string, int searchedChar)
+char	*ft_strchr(const char *s, int c)
 {
-	unsigned char	occ;
+	unsigned char	searched;
 	int				lenght;
 	int				index;
 
-	occ = (unsigned char)searchedChar;
-	lenght = ft_strlen(string);
+	searched = (unsigned char)c;
+	lenght = ft_strlen(s);
 	index = 0;
-	while (string[index] && index <= lenght)
+	while (s[index] && index <= lenght)
 	{
-		if (occ == string[index])
-			return ((char *)&string[index]);
+		if (searched == s[index])
+			return ((char *)&s[index]);
 		index++;
 	}
 	return (NULL);

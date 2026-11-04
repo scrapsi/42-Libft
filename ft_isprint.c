@@ -6,11 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:09:42 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:05:01 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:53:56 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isprint(char c)
+int	ft_isprint(int c)
 {
 	if (c >= 32 && c <= 126)
 		return (1);

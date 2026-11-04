@@ -6,16 +6,18 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:12:03 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:28:54 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:13:26 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_strlen(const char *str)
+#include "libft.h"
+
+size_t	ft_strlen(const char *s)
 {
 	int	lenght;
 
 	lenght = 0;
-	while (str[lenght])
+	while (s[lenght])
 		lenght++;
 	return (lenght);
 }
@@ -27,6 +29,6 @@ int	main(void)
 	char	*src;
 
 	src = "Hello World !";
-	printf("src lenght : {%d}\n", ft_strlen(src));
+	printf("src lenght : {%zu}\n", ft_strlen(src));
 	return (0);
 } */

@@ -6,11 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:07:57 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:02:08 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:48:58 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isascii(char c)
+int	ft_isascii(int c)
 {
 	if (c >= 0 && c <= 127)
 		return (1);

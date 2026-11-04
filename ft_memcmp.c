@@ -6,24 +6,24 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:44:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 11:01:48 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:00:53 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_memcmp(const void *s1, const void *s2, size_t size)
+int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
-	unsigned char	*n_s1;
-	unsigned char	*n_s2;
+	unsigned char	*string1;
+	unsigned char	*string2;
 	size_t			index;
 
-	n_s1 = (unsigned char *)s1;
-	n_s2 = (unsigned char *)s2;
+	string1 = (unsigned char *)s1;
+	string2 = (unsigned char *)s2;
 	index = 0;
-	while (n_s1[index] == n_s2[index])
+	while ((string1[index] == string2[index]) && index < n)
 		index++;
-	return (n_s1[index] - n_s2[index]);
+	return (string1[index] - string2[index]);
 }
 
 /* #include <stdio.h>

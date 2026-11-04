@@ -6,26 +6,26 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:33:31 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:55:47 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:53:54 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memchr(const void *ptr, int c, size_t size)
+void	*ft_memchr(const void *s, int c, size_t n)
 {
-	unsigned char	*n_ptr;
+	unsigned char	*ptr;
 	unsigned char	searched;
 	size_t			index;
 
-	n_ptr = (unsigned char *)ptr;
+	ptr = (unsigned char *)s;
 	searched = (unsigned char)c;
 	index = 0;
-	while (index < size)
+	while (index < n)
 	{
-		if (n_ptr[index] == searched)
+		if (ptr[index] == searched)
 		{
-			return (&n_ptr[index]);
+			return (&ptr[index]);
 		}
 		index++;
 	}

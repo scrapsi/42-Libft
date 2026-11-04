@@ -6,13 +6,13 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:10:02 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 11:33:02 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:12:49 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_strnstr(const char *src, const char *to_find, size_t size)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 	size_t	j;
@@ -20,18 +20,18 @@ char	*ft_strnstr(const char *src, const char *to_find, size_t size)
 
 	i = 0;
 	j = 0;
-	if (ft_strlen(to_find) == 0)
-		return ((char *)src);
-	while (src[i] && i < size)
+	if (ft_strlen(little) == 0)
+		return ((char *)big);
+	while (big[i] && i < len)
 	{
 		tmp = i;
-		while (src[i] == to_find[j])
+		while (big[i] == little[j])
 		{
 			i++;
 			j++;
 		}
-		if (j == ft_strlen(to_find))
-			return ((char *)&src[tmp]);
+		if (j == ft_strlen(little))
+			return ((char *)&big[tmp]);
 		else
 			j = 0;
 		i++;
@@ -43,10 +43,10 @@ char	*ft_strnstr(const char *src, const char *to_find, size_t size)
 
 int	main(void)
 {
-	char	*src;
-	char	*to_find;
+	char	*big;
+	char	*little;
 
-	src = "Hello World !";
-	to_find = "Wor";
-	printf("%s", ft_strnstr(src, to_find, 10));
+	big = "Hello World !";
+	little = "Wor";
+	printf("%s", ft_strnstr(big, little, 10));
 } */

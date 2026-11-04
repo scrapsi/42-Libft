@@ -6,34 +6,34 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:29:51 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:00:48 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memmove(void *dest, const void *src, size_t size)
+void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	unsigned char	*n_src;
-	unsigned char	*n_dest;
+	unsigned char	*s;
+	unsigned char	*d;
 	size_t			index;
 
-	n_src = (unsigned char *)src;
-	n_dest = (unsigned char *)dest;
+	s = (unsigned char *)src;
+	d = (unsigned char *)dest;
 	index = 0;
-	if (n_src < n_dest)
+	if (s < d)
 	{
-		while (size)
+		while (n)
 		{
-			size--;
-			n_dest[size] = n_src[size];
+			n--;
+			d[n] = s[n];
 		}
 	}
 	else
 	{
-		while (index < size)
+		while (index < n)
 		{
-			n_dest[size] = n_src[size];
+			d[n] = s[n];
 			index++;
 		}
 	}

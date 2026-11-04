@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 15:00:27 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:45:50 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,10 +53,6 @@ int	ft_atoi(const char *str)
 
 int	main(int ac, char **av)
 {
-	printf("ft_atoi(    -42) :  {%d}\n", ft_atoi("    -42"));
-	printf("atoi(    -42)    :  {%d}\n", atoi("    -42"));
-	printf("ft_atoi(    42)  :  {%d}\n", ft_atoi("    42"));
-	printf("atoi(    42)     :  {%d}\n", atoi("    42"));
-	printf("ft_atoi(    --42) : {%d}\n", ft_atoi("    --42"));
-	printf("atoi(    --42)    : {%d}", atoi("    --42"));
+	printf("ft_atoi :  {%d}\n", ft_atoi(av[1]));
+	printf("atoi    :  {%d}\n", atoi(av[1]));
 } */

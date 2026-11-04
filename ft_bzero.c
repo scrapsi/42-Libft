@@ -6,22 +6,22 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:05:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 11:09:12 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:09:22 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_bzero(void *ptr, size_t size)
+void	ft_bzero(void *s, size_t n)
 {
-	unsigned char	*n_ptr;
+	unsigned char	*ptr;
 	size_t			index;
 
-	n_ptr = (unsigned char *)ptr;
+	ptr = (unsigned char *)s;
 	index = 0;
-	while (index < size)
+	while (index < n)
 	{
-		n_ptr[index] = '\0';
+		ptr[index] = '\0';
 		index++;
 	}
 }
