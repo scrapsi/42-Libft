@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 16:13:51 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:44:20 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	isspace3(char c)
 	return (0);
 }
 
-int	ft_atoi(const char *str)
+int	ft_atoi(const char *nptr)
 {
 	int	index;
 	int	sign;
@@ -28,21 +28,21 @@ int	ft_atoi(const char *str)
 	index = 0;
 	sign = 1;
 	result = 0;
-	while (isspace3(str[index]) == 1)
+	while (isspace3(nptr[index]) == 1)
 		index++;
-	if (str[index] == '-' || str[index] == '+')
+	if (nptr[index] == '-' || nptr[index] == '+')
 	{
-		if (str[index] == '-')
+		if (nptr[index] == '-')
 		{
 			sign = -sign;
 			index++;
 		}
-		if ((str[index + 1] == '-') || (str[index + 1] == '+'))
+		if ((nptr[index + 1] == '-') || (nptr[index + 1] == '+'))
 			return (0);
 	}
-	while (str[index] >= '0' && str[index] <= '9')
+	while (nptr[index] >= '0' && nptr[index] <= '9')
 	{
-		result = result * 10 + ((str[index]) - '0');
+		result = result * 10 + ((nptr[index]) - '0');
 		index++;
 	}
 	return (result * sign);

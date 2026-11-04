@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 16:31:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 16:02:48 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 16:35:29 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,12 @@
 
 char	*ft_strchr(const char *s, int c)
 {
-	unsigned char	searched;
-	int				lenght;
-	int				index;
+	int	index;
 
-	searched = (unsigned char)c;
-	lenght = ft_strlen(s);
 	index = 0;
-	while (s[index] && index <= lenght)
-	{
-		if (searched == s[index])
-			return ((char *)&s[index]);
+	while (s[index] != c)
 		index++;
-	}
-	return (NULL);
+	return ((char *)&s[index]);
 }
 
 /* #include <stdio.h>
@@ -35,6 +27,6 @@ char	*ft_strchr(const char *s, int c)
 int	main(void)
 {
 	printf("ft_strchr(Hello World !, 'o')\n");
-	printf("founded : {%s}",ft_strchr("Hello World !", 'o'));
+	printf("founded : {%s}", ft_strchr("Hello World !", 'o'));
 	return (0);
 } */
