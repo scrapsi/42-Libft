@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 15:47:16 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 16:31:06 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:28:48 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,14 @@ int	ft_tolower(int c)
 		return (c + 32);
 	return (c);
 }
-/*
-#include <ctype.h>
+
+/* #include <ctype.h>
 #include <stdio.h>
 
 int	main(void)
 {
-	printf("ft_tolower : {%d}\n", ft_tolower(5));
-	printf("original function {%d}", tolower(5));
-}
-*/
+	printf("A ascii code = 65\n");
+	printf("ft_tolower('A') : {%d}\n", ft_tolower('A'));
+	printf("tolower('A')    : {%d}", tolower('A'));
+	return (0);
+} */

@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:09:42 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 15:35:16 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:05:01 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,3 +16,12 @@ int	ft_isprint(char c)
 		return (1);
 	return (0);
 }
+
+/* #include <stdio.h>
+
+int	main(void)
+{
+	printf("ft_isprint('c') : {%d}\n", ft_isprint('c'));
+	printf("ft_isprint(20) : {%d}", ft_isprint(20));
+	return (0);
+} */

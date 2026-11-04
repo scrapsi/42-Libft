@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 16:27:34 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 16:30:47 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:30:12 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,14 @@ int	ft_toupper(int c)
 		return (c - 32);
 	return (c);
 }
-/*
-#include <ctype.h>
+
+/* #include <ctype.h>
 #include <stdio.h>
 
 int	main(void)
 {
-	printf("ft_toupper : {%d}\n", ft_toupper('a'));
-	printf("original function {%d}", toupper('a'));
-}
-*/
+	printf("a ascii code = 97\n");
+	printf("ft_toupper('a') : {%d}\n", ft_toupper('a'));
+	printf("toupper('a')    : {%d}", toupper('a'));
+	return (0);
+} */

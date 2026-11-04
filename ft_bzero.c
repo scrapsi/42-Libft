@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:05:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 17:47:36 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:29:30 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,12 +25,14 @@ void	ft_bzero(void *ptr, size_t size)
 		index++;
 	}
 }
-/*
+
+/* #include <stdio.h>
+
 int	main(void)
 {
-	char	src[10] = "Bonjour";
+	char	src[] = "Hello World !";
 
-	ft_bzero(src, 7);
-	printf("%s", src);
-}
-*/
+	ft_bzero(src, 5);
+	printf("ft_bzero(src, 5) : {%s}", src);
+	return (0);
+} */

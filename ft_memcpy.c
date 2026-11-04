@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:19:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 15:35:13 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:22:09 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,16 +28,16 @@ void	*ft_memcpy(void *dest, const void *src, size_t size)
 	}
 	return (dest);
 }
-/*
-#include <stdio.h>
+
+/* #include <stdio.h>
 
 int	main(void)
 {
-	char	*src;
-	char	dest[100];
+	char *src;
+	char dest[100];
 
-	src = "bonjour";
+	src = "Hello World !";
 	ft_memcpy(dest, src, 5);
-	printf("%s", dest);
-}
-*/
+	printf("ft_memcpy(dest, src, 5) : {%s}", dest);
+	return (0);
+} */

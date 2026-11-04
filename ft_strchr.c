@@ -6,17 +6,17 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 16:31:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 17:52:20 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:22:01 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*strchr(const char *string, int searchedChar)
+char	*ft_strchr(const char *string, int searchedChar)
 {
-	unsigned char occ;
-	int lenght;
-	int index;
+	unsigned char	occ;
+	int				lenght;
+	int				index;
 
 	occ = (unsigned char)searchedChar;
 	lenght = ft_strlen(string);
@@ -29,11 +29,12 @@ char	*strchr(const char *string, int searchedChar)
 	}
 	return (NULL);
 }
-/*
-#include <stdio.h>
+
+/* #include <stdio.h>
 
 int	main(void)
 {
-	printf("founded character : {%s}", ft_strchr("Bonjour", 'o'));
-}
-*/
+	printf("ft_strchr(Hello World !, 'o')\n");
+	printf("founded : {%s}",ft_strchr("Hello World !", 'o'));
+	return (0);
+} */

@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:46:09 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 15:35:02 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:22:04 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,16 +28,16 @@ void	*ft_memset(void *ptr, int value, size_t size)
 	}
 	return (ptr);
 }
-/*
-#include <stdio.h>
+
+/* #include <stdio.h>
 
 int	main(void)
 {
 	char	*src;
 	char	dest[100];
 
-	src = "bonjour comment ca va";
+	src = "Hello World !";
 	ft_memset(dest, 'x', 5);
-	printf("%s", dest);
-}
-*/
+	printf("ft_memset(dest, 'x', 5) : {%s}", dest);
+	return (0);
+} */

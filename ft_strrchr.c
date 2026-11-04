@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 17:47:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 17:59:36 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:28:50 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,11 +27,12 @@ char	*ft_strrchr(const char *string, int searchedChar)
 	}
 	return (NULL);
 }
-/*
-#include <stdio.h>
+
+/* #include <stdio.h>
 
 int	main(void)
 {
-	printf("founded character : {%s}", ft_strrchr("Bonjour", 'n'));
-}
-*/
+	printf("ft_strrchr(Hello World !, 'o')\n");
+	printf("founded : {%s}",ft_strrchr("Hello World !", 'o'));
+	return (0);
+} */

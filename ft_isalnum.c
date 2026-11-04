@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:01:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 15:35:25 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 09:56:46 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,3 +18,12 @@ int	ft_isalnum(char c)
 		return (1);
 	return (0);
 }
+
+/* #include <stdio.h>
+
+int	main(void)
+{
+	printf("ft_isalnum('c') : {%d}\n", ft_isalnum('c'));
+	printf("ft_isalnum(' ') : {%d}", ft_isalnum(' '));
+	return (0);
+} */

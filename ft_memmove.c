@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/03 17:57:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/04 10:29:51 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,22 +40,24 @@ void	*ft_memmove(void *dest, const void *src, size_t size)
 	return (dest);
 }
 
-#include <stdio.h>
+/* #include <stdio.h>
 
 int	main(void)
 {
-	char	target1[] = "Hello World !";
-	char	*p1;
-	char	*source1;
-	char	target2[] = "Hello World !";
-	char	*p2;
-	char	*source2;
+	char	string1[] = "Hello World !";
+	char	*dest1;
+	char	*src1;
+	char	string2[] = "Hello World !";
+	char	*dest2;
+	char	*src2;
 
-	p1 = target1 + 5;
-	source1 = target1;
-	p2 = target2 + 5;
-	source2 = target2;
-	ft_memmove(p1, source1, 5);
-	memmove(p2, source2, 5);
-	printf("ft_memset {%s}, original memset {%s}", target1, target2);
-}
+	dest1 = string1 + 5;
+	src1 = string1;
+	dest2 = string2 + 5;
+	src2 = string2;
+	ft_memmove(dest1, src1, 5);
+	memmove(dest2, src2, 5);
+	printf("ft_memmove(dest1, src1, 5) : {%s}\n", string1);
+	printf("memmove(dest2, src2, 5)    : {%s}", string2);
+	return (0);
+} */
