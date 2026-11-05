@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 13:29:24 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 13:52:29 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 19:39:09 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,6 +44,6 @@ int	main(void)
 
 	printf("ft_strdup(src) : {%s}\n", ft_strdup(src));
 	printf("strdup(src)    : {%s}\n", strdup(src));
-    
+
 	return (0);
 } */

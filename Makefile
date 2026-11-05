@@ -6,7 +6,7 @@
 #    By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/04 15:01:04 by baantoin          #+#    #+#              #
-#    Updated: 2026/11/05 11:25:36 by baantoin         ###   ########.fr        #
+#    Updated: 2026/11/05 16:51:26 by baantoin         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -16,9 +16,10 @@ CFLAGS	= -Wall -Wextra -Werror
 
 LIBC	= ft_atoi.c ft_bzero.c ft_calloc.c ft_isalnum.c ft_isalpha.c \
 		ft_isascii.c ft_isdigit.c ft_isprint.c ft_memchr.c ft_memcmp.c \
-		ft_memcpy.c ft_memmove.c ft_memset.c ft_strchr.c ft_strlcat.c \
-		ft_strlcpy.c ft_strlen.c ft_strncmp.c ft_strnstr.c ft_strrchr.c \
-		ft_tolower.c ft_toupper.c
+		ft_memcpy.c ft_memmove.c ft_memset.c ft_strchr.c ft_strdup.c \
+		ft_strlcat.c ft_strlcpy.c ft_strlen.c ft_strncmp.c ft_strnstr.c \
+		ft_strrchr.c ft_tolower.c ft_toupper.c
+
 OBJS	= $(LIBC:.c=.o)
 
 all: $(NAME)
