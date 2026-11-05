@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:54:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 11:24:19 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 13:55:16 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,19 +27,25 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	return (tab);
 }
 
-/* #include <stdio.h>
-#include <stdint.h>
+/* #include "libft.h"
+#include <stdio.h>
 #include <stdlib.h>
 
 int	main(void)
 {
-	volatile size_t	big;
+	int *ft_tab;
+	int *tab;
 
-	big = 4294967296;
-	printf("ft_calloc(2^32, 2^32) : %p\n", ft_calloc(big, big));
-	printf("calloc(2^32, 2^32)    : %p\n", calloc(big, big));
-	big = SIZE_MAX;
-	printf("ft_calloc(SIZE_MAX, 2) : %p\n", ft_calloc(big, 2));
-	printf("calloc(SIZE_MAX, 2)    : %p\n", calloc(big, 2));
+	ft_tab = ft_calloc(5, sizeof(int));
+	tab = calloc(5, sizeof(int));
+
+	printf("ft_calloc : {%d, %d, %d, %d, %d}\n", ft_tab[0], ft_tab[1],
+		ft_tab[2], ft_tab[3], ft_tab[4]);
+	printf("calloc    : {%d, %d, %d, %d, %d}\n\n", tab[0], tab[1], tab[2],
+		tab[3], tab[4]);
+
+	printf("ft_calloc(0, sizeof(int)) : {%p}\n", ft_calloc(0, sizeof(int)));
+	printf("calloc(0, sizeof(int))    : {%p}\n", calloc(0, sizeof(int)));
+
 	return (0);
 } */
