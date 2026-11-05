@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 15:47:16 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 10:28:48 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:58:13 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,8 +24,14 @@ int	ft_tolower(int c)
 
 int	main(void)
 {
-	printf("A ascii code = 65\n");
-	printf("ft_tolower('A') : {%d}\n", ft_tolower('A'));
-	printf("tolower('A')    : {%d}", tolower('A'));
+	printf("ft_tolower('A') : %c (%d)\n", ft_tolower('A'), ft_tolower('A'));
+	printf("tolower('A')    : %c (%d)\n\n", tolower('A'), tolower('A'));
+
+	printf("ft_tolower('z') : %c (%d)\n", ft_tolower('z'), ft_tolower('z'));
+	printf("tolower('z')    : %c (%d)\n\n", tolower('z'), tolower('z'));
+
+	printf("ft_tolower('5') : %c (%d)\n", ft_tolower('5'), ft_tolower('5'));
+	printf("tolower('5')    : %c (%d)\n", tolower('5'), tolower('5'));
+
 	return (0);
 } */

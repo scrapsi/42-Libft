@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:10:02 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 16:12:49 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:54:15 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,37 +16,40 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 	size_t	j;
-	size_t	tmp;
 
-	i = 0;
-	j = 0;
-	if (ft_strlen(little) == 0)
+	if (little[0] == '\0')
 		return ((char *)big);
+	i = 0;
 	while (big[i] && i < len)
 	{
-		tmp = i;
-		while (big[i] == little[j])
-		{
-			i++;
+		j = 0;
+		while (i + j < len && little[j] && big[i + j] == little[j])
 			j++;
-		}
-		if (j == ft_strlen(little))
-			return ((char *)&big[tmp]);
-		else
-			j = 0;
+		if (little[j] == '\0')
+			return ((char *)(big + i));
 		i++;
 	}
 	return (NULL);
 }
 
-/* #include <stdio.h>
+/* #include <bsd/string.h>
+#include <stdio.h>
 
 int	main(void)
 {
-	char	*big;
-	char	*little;
+	char *big;
+	char *little;
 
 	big = "Hello World !";
 	little = "Wor";
-	printf("%s", ft_strnstr(big, little, 10));
+	printf("ft_strnstr(big, little, 10) : {%s}\n", ft_strnstr(big, little, 10));
+	printf("strnstr(big, little, 10)    : {%s}\n\n", strnstr(big, little, 10));
+
+	printf("ft_strnstr(big, little, 8) : {%s}\n", ft_strnstr(big, little, 8));
+	printf("strnstr(big, little, 8)    : {%s}\n\n", strnstr(big, little, 8));
+
+	printf("ft_strnstr(big, \"\", 0) : {%s}\n", ft_strnstr(big, "", 0));
+	printf("strnstr(big, \"\", 0)    : {%s}\n", strnstr(big, "", 0));
+
+	return (0);
 } */

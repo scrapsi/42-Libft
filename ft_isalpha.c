@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 14:57:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 15:48:48 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:58:41 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,11 +17,25 @@ int	ft_isalpha(int c)
 	return (0);
 }
 
-/* #include <stdio.h>
+/* #include <ctype.h>
+#include <stdio.h>
 
 int	main(void)
 {
 	printf("ft_isalpha('c') : {%d}\n", ft_isalpha('c'));
-	printf("ft_isalpha(' ') : {%d}", ft_isalpha(' '));
+	printf("isalpha('c')    : {%d}\n\n", isalpha('c'));
+
+	printf("ft_isalpha('Z') : {%d}\n", ft_isalpha('Z'));
+	printf("isalpha('Z')    : {%d}\n\n", isalpha('Z'));
+
+	printf("ft_isalpha('a') : {%d}\n", ft_isalpha('a'));
+	printf("isalpha('a')    : {%d}\n\n", isalpha('a'));
+
+	printf("ft_isalpha('5') : {%d}\n", ft_isalpha('5'));
+	printf("isalpha('5')    : {%d}\n\n", isalpha('5'));
+
+	printf("ft_isalpha(' ') : {%d}\n", ft_isalpha(' '));
+	printf("isalpha(' ')    : {%d}\n\n", isalpha(' '));
+
 	return (0);
 } */

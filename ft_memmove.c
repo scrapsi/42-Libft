@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 16:00:48 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:25:14 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,9 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	s = (unsigned char *)src;
 	d = (unsigned char *)dest;
 	index = 0;
-	if (s < d)
+	if (d > s)
 	{
-		while (n)
+		while (n > 0)
 		{
 			n--;
 			d[n] = s[n];
@@ -33,7 +33,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	{
 		while (index < n)
 		{
-			d[n] = s[n];
+			d[index] = s[index];
 			index++;
 		}
 	}
@@ -44,12 +44,12 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 
 int	main(void)
 {
-	char	string1[] = "Hello World !";
-	char	*dest1;
-	char	*src1;
-	char	string2[] = "Hello World !";
-	char	*dest2;
-	char	*src2;
+	char string1[] = "Hello World !";
+	char string2[] = "Hello World !";
+	char *dest1;
+	char *src1;
+	char *dest2;
+	char *src2;
 
 	dest1 = string1 + 5;
 	src1 = string1;
@@ -58,6 +58,7 @@ int	main(void)
 	ft_memmove(dest1, src1, 5);
 	memmove(dest2, src2, 5);
 	printf("ft_memmove(dest1, src1, 5) : {%s}\n", string1);
-	printf("memmove(dest2, src2, 5)    : {%s}", string2);
+	printf("memmove(dest2, src2, 5)    : {%s}\n", string2);
+
 	return (0);
 } */

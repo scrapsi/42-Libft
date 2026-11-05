@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:33:31 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 15:53:54 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:58:26 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,15 +33,23 @@ void	*ft_memchr(const void *s, int c, size_t n)
 }
 
 /* #include <stdio.h>
-#include <string.h>
 
 int	main(void)
 {
 	char *src;
 
 	src = "Hello World !";
-	ft_memchr(src, 'o', 5);
-	printf("ft_memchr(src, 'o', 5) : {%p}\n", ft_memchr(src, 'o', 2));
-	printf("memchr(src, 'o', 5)    : {%p}", memchr(src, 'o', 2));
+	printf("ft_memchr(src, 'o', 5) : {%p}\n", ft_memchr(src, 'o', 5));
+	printf("memchr(src, 'o', 5)    : {%p}\n\n", memchr(src, 'o', 5));
+
+	printf("ft_memchr(src, 'o', 2) : {%p}\n", ft_memchr(src, 'o', 2));
+	printf("memchr(src, 'o', 2)    : {%p}\n\n", memchr(src, 'o', 2));
+
+	printf("ft_memchr(src, 'z', 13) : {%p}\n", ft_memchr(src, 'z', 13));
+	printf("memchr(src, 'z', 13)    : {%p}\n\n", memchr(src, 'z', 13));
+
+	printf("ft_memchr(src, 'H', 0) : {%p}\n", ft_memchr(src, 'H', 0));
+	printf("memchr(src, 'H', 0)    : {%p}\n\n", memchr(src, 'H', 0));
+
 	return (0);
 } */

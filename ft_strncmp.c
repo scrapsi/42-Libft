@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 18:00:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 16:08:54 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:46:14 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,20 +14,32 @@
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
-	int	index;
+	size_t	index;
 
 	index = 0;
-	while ((s1[index] == s2[index]) && index < n)
+	while (index < n && s1[index] == s2[index])
+	{
+		if (s1[index] == '\0')
+			return (0);
 		index++;
-	return (s1[index] - s2[index]);
+	}
+	if (index == n)
+		return (0);
+	return ((unsigned char)s1[index] - (unsigned char)s2[index]);
 }
 
 /* #include <stdio.h>
-#include <string.h>
 
 int	main(void)
 {
 	printf("ft_strncmp(Hello, Hi, 5) : {%d}\n", ft_strncmp("Hello", "Hi", 5));
-	printf("strncmp(Hello, Hi, 5)    : {%d}", strncmp("Hello", "Hi", 5));
+	printf("strncmp(Hello, Hi, 5)    : {%d}\n\n", strncmp("Hello", "Hi", 5));
+
+	printf("ft_strncmp(Hi, Hi, 5) : {%d}\n", ft_strncmp("Hello", "Hello", 5));
+	printf("strncmp(Hi, Hi, 5)    : {%d}\n\n", strncmp("Hello", "Hello", 5));
+
+	printf("ft_strncmp(Hello, Hi, 0) : {%d}\n", ft_strncmp("Hello", "Hi", 0));
+	printf("strncmp(Hello, Hi, 0)    : {%d}\n", strncmp("Hello", "Hi", 0));
+
 	return (0);
 } */

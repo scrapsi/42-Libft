@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:01:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/04 16:14:53 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 08:58:44 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,11 +19,22 @@ int	ft_isalnum(int c)
 	return (0);
 }
 
-/* #include <stdio.h>
+/* #include <ctype.h>
+#include <stdio.h>
 
 int	main(void)
 {
 	printf("ft_isalnum('c') : {%d}\n", ft_isalnum('c'));
-	printf("ft_isalnum(' ') : {%d}", ft_isalnum(' '));
+	printf("isalnum('c')    : {%d}\n\n", isalnum('c'));
+
+	printf("ft_isalnum('Z') : {%d}\n", ft_isalnum('Z'));
+	printf("isalnum('Z')    : {%d}\n\n", isalnum('Z'));
+
+	printf("ft_isalnum('5') : {%d}\n", ft_isalnum('5'));
+	printf("isalnum('5')    : {%d}\n\n", isalnum('5'));
+
+	printf("ft_isalnum(' ') : {%d}\n", ft_isalnum(' '));
+	printf("isalnum(' ')    : {%d}\n\n", isalnum(' '));
+
 	return (0);
 } */
