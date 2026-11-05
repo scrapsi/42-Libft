@@ -6,27 +6,27 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:19:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:21:41 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 10:56:49 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*ft_memcpy(void *s1, const void *s2, size_t n)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	unsigned char	*s;
 	unsigned char	*d;
 	size_t			index;
 
-	d = (unsigned char *)s1;
-	s = (unsigned char *)s2;
+	d = (unsigned char *)dest;
+	s = (unsigned char *)src;
 	index = 0;
 	while (index < n)
 	{
 		d[index] = s[index];
 		index++;
 	}
-	return (s1);
+	return (dest);
 }
 
 /* #include <stdio.h>

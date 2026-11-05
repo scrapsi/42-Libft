@@ -6,26 +6,26 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:35:05 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/05 10:00:08 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	ft_strlcat(char *dst, const char *src, size_t dstsize)
+size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	size_t	index;
 	size_t	dst_len;
 	size_t	src_len;
 
 	dst_len = 0;
-	while (dst_len < dstsize && dst[dst_len])
+	while (dst_len < size && dst[dst_len])
 		dst_len++;
 	src_len = ft_strlen(src);
-	if (dst_len == dstsize)
-		return (dstsize + src_len);
+	if (dst_len == size)
+		return (size + src_len);
 	index = 0;
-	while (src[index] && (dst_len + index < dstsize - 1))
+	while (src[index] && (dst_len + index < size - 1))
 	{
 		dst[dst_len + index] = src[index];
 		index++;
