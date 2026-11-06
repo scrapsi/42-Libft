@@ -5,29 +5,29 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 16:51:39 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 17:08:43 by baantoin         ###   ########.fr       */
+/*   Created: 2026/11/05 08:23:25 by baantoin          #+#    #+#             */
+/*   Updated: 2026/11/06 10:36:12 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(const char *s, unsigned int start, size_t len)
 {
-	char			*string;
-	unsigned int	index;
+	char	*string;
+	size_t	size;
 
-	index = 0;
-	string = malloc(sizeof(char) * len);
-	if (string == NULL)
+	if (s == NULL)
 		return (NULL);
-	while (index < len - 1)
-	{
-		string[index] = s[start];
-		index++;
-		start++;
-	}
-	string[index] = '\0';
+	if (start >= ft_strlen(s))
+		return (ft_strdup(""));
+	size = ft_strlen(s + start);
+	if (len > size)
+		len = size;
+	string = (char *)malloc(sizeof(char) * (len + 1));
+	if (!string)
+		return (NULL);
+	ft_strlcpy(string, s + start, len + 1);
 	return (string);
 }
 
@@ -35,7 +35,26 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 
 int	main(void)
 {
-	char *str1 = "qwdqwdwqdwq";
+	char *str;
+	char *result;
 
-	printf("new string : {%s}", ft_substr(str1, 1, 2));
+	str = "Hello World !";
+
+	result = ft_substr(str, 1, 2);
+	printf("ft_substr(Hello World !, 1, 2)   : {%s}\n\n", result);
+	free(result);
+
+	result = ft_substr(str, 0, 100);
+	printf("ft_substr(Hello World !, 0, 100) : {%s}\n\n", result);
+	free(result);
+
+	result = ft_substr(str, 8, 100);
+	printf("ft_substr(Hello World !, 8, 100) : {%s}\n\n", result);
+	free(result);
+
+	result = ft_substr(str, 3, 0);
+	printf("ft_substr(Hello World !, 3, 0)   : {%s}\n", result);
+	free(result);
+
+	return (0);
 } */

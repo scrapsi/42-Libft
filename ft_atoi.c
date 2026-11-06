@@ -6,13 +6,13 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 09:03:56 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/06 10:50:28 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	isspace3(char c)
+static int	isspace3(char c)
 {
 	if ((c >= 9 && c <= 13) || (c == ' '))
 		return (1);
@@ -35,8 +35,6 @@ int	ft_atoi(const char *nptr)
 		if (nptr[index] == '-')
 			sign = -sign;
 		index++;
-		if ((nptr[index + 1] == '-') || (nptr[index + 1] == '+'))
-			return (0);
 	}
 	while (nptr[index] >= '0' && nptr[index] <= '9')
 	{
@@ -47,7 +45,6 @@ int	ft_atoi(const char *nptr)
 }
 
 /* #include <stdio.h>
-#include <stdlib.h>
 
 int	main(void)
 {
@@ -63,29 +60,12 @@ int	main(void)
 	printf("ft_atoi(\"   42\")     : {%d}\n", ft_atoi("   42"));
 	printf("atoi(\"   42\")        : {%d}\n\n", atoi("   42"));
 
-	printf("ft_atoi(\"\\t\\n42\")    : {%d}\n", ft_atoi("\t\n42"));
-	printf("atoi(\"\\t\\n42\")       : {%d}\n\n", atoi("\t\n42"));
-
-	printf("ft_atoi(\"42abc\")     : {%d}\n", ft_atoi("42abc"));
-	printf("atoi(\"42abc\")        : {%d}\n\n", atoi("42abc"));
-
-	printf("ft_atoi(\"abc42\")     : {%d}\n", ft_atoi("abc42"));
-	printf("atoi(\"abc42\")        : {%d}\n\n", atoi("abc42"));
-
-	printf("ft_atoi(\"--42\")      : {%d}\n", ft_atoi("--42"));
-	printf("atoi(\"--42\")         : {%d}\n\n", atoi("--42"));
 
 	printf("ft_atoi(\"+-42\")      : {%d}\n", ft_atoi("+-42"));
 	printf("atoi(\"+-42\")         : {%d}\n\n", atoi("+-42"));
 
 	printf("ft_atoi(\"\")          : {%d}\n", ft_atoi(""));
 	printf("atoi(\"\")             : {%d}\n\n", atoi(""));
-
-	printf("ft_atoi(\"+\")         : {%d}\n", ft_atoi("+"));
-	printf("atoi(\"+\")            : {%d}\n\n", atoi("+"));
-
-	printf("ft_atoi(\"-\")         : {%d}\n", ft_atoi("-"));
-	printf("atoi(\"-\")            : {%d}\n\n", atoi("-"));
 
 	printf("ft_atoi(\"2147483647\"): {%d}\n", ft_atoi("2147483647"));
 	printf("atoi(\"2147483647\")   : {%d}\n\n", atoi("2147483647"));

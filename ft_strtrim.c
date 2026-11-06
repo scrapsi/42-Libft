@@ -6,13 +6,13 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:22:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/06 10:08:16 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/06 10:43:36 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_in_set(char c, char const *set)
+static int	ft_in_set(char c, char const *set)
 {
 	int	i;
 
