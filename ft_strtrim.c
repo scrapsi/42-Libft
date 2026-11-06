@@ -6,43 +6,81 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:22:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 19:49:54 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/06 10:08:16 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
-int	ft_find_occ(char const *s1, char const *set)
+int	ft_in_set(char c, char const *set)
 {
 	int	i;
-	int	j;
-	int	found;
 
 	i = 0;
-	found = 0;
-	while (i < ft_strlen(set))
+	while (set[i])
 	{
-		j = 0;
-		while (s1[j])
-		{
-			if (s1[j] == set[i])
-				found++;
-			j++;
-		}
+		if (set[i] == c)
+			return (1);
 		i++;
 	}
-	return (found);
+	return (0);
 }
 
-// char	*ft_strtrim(char const *s1, char const *set)
-//{
-//	char	*string;
-//
-//	string = malloc
-//}
+char	*ft_strtrim(char const *s1, char const *set)
+{
+	int		start;
+	int		end;
+	int		index;
+	char	*string;
+
+	if (s1 == NULL || set == NULL)
+		return (NULL);
+	start = 0;
+	end = ft_strlen(s1) - 1;
+	while (s1[start] && ft_in_set(s1[start], set))
+		start++;
+	while (end >= start && ft_in_set(s1[end], set))
+		end--;
+	string = malloc(end - start + 2);
+	if (!string)
+		return (NULL);
+	index = 0;
+	while (start <= end)
+	{
+		string[index] = s1[start];
+		index++;
+		start++;
+	}
+	string[index] = '\0';
+	return (string);
+}
+
+/* #include <stdio.h>
 
 int	main(void)
 {
-	printf("total {%d}", ft_find_occ("aaaD", "D"));
-}
+	char *s1;
+
+	s1 = ft_strtrim("xxhelloxx", "x");
+	printf("ft_strtrim(xxhelloxx, x)           : {%s}\n\n", s1);
+
+	s1 = ft_strtrim("xxhelloxxworldxx", "x");
+	printf("ft_strtrim(xxhelloxxworldxx, x)    : {%s}\n\n", s1);
+
+	s1 = ft_strtrim("  hello world  ", " ");
+	printf("ft_strtrim(  hello world  , space) : {%s}\n\n", s1);
+
+	s1 = ft_strtrim("xxxx", "x");
+	printf("ft_strtrim(xxxx, x)                : {%s}\n\n", s1);
+
+	s1 = ft_strtrim("", "x");
+	printf("ft_strtrim(, x)                    : {%s}\n\n", s1);
+
+	s1 = ft_strtrim("hello", "");
+	printf("ft_strtrim(hello, )                : {%s}\n\n", s1);
+
+	s1 = ft_strtrim("abcba", "ab");
+	printf("ft_strtrim(abcba, ab)              : {%s}\n", s1);
+
+	return (0);
+} */
