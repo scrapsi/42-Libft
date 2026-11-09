@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:10:02 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:54:15 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 12:19:24 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 		while (i + j < len && little[j] && big[i + j] == little[j])
 			j++;
 		if (little[j] == '\0')
-			return ((char *)(big + i));
+			return ((char *)(&big[i]));
 		i++;
 	}
 	return (NULL);
