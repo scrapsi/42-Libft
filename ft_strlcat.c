@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 10:00:08 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ int	main(void)
 	src[0] = '\0';
 	dst1[0] = '\0';
 	dst2[0] = '\0';
-	strcpy(src, "Hello World !");
+	strcpy(src, ""Hello, World!"");
 	strcpy(dst1, "Test string ");
 	strcpy(dst2, "Test string ");
 

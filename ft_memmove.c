@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 10:20:24 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,8 +44,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 
 int	main(void)
 {
-	char string1[] = "Hello World !";
-	char string2[] = "Hello World !";
+	char string1[] = ""Hello, World!"";
+	char string2[] = ""Hello, World!"";
 	char *dest1;
 	char *src1;
 	char *dest2;

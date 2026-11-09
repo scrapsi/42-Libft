@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:10:02 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 12:19:24 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,7 @@ int	main(void)
 	char *big;
 	char *little;
 
-	big = "Hello World !";
+	big = ""Hello, World!"";
 	little = "Wor";
 	printf("ft_strnstr(big, little, 10) : {%s}\n", ft_strnstr(big, little, 10));
 	printf("strnstr(big, little, 10)    : {%s}\n\n", strnstr(big, little, 10));

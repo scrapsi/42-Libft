@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:05:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 15:35:59 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,10 +31,10 @@ void	ft_bzero(void *s, size_t n)
 
 int	main(void)
 {
-	char src1[] = "Hello World !";
-	char src2[] = "Hello World !";
-	char src3[] = "Hello World !";
-	char src4[] = "Hello World !";
+	char src1[] = ""Hello, World!"";
+	char src2[] = ""Hello, World!"";
+	char src3[] = ""Hello, World!"";
+	char src4[] = ""Hello, World!"";
 
 	ft_bzero(src1, 5);
 	bzero(src2, 5);

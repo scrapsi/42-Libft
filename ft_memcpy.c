@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:19:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 10:56:49 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,7 @@ int	main(void)
 	char dest1[100];
 	char dest2[100];
 
-	src = "Hello World !";
+	src = ""Hello, World!"";
 	ft_memcpy(dest1, src, 5);
 	memcpy(dest2, src, 5);
 	printf("ft_memcpy(dest1, src, 5) : {%s}\n", dest1);

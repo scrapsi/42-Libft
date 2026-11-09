@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:12:03 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:43:45 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ int	main(void)
 {
 	char	*src;
 
-	src = "Hello World !";
+	src = ""Hello, World!"";
 	printf("ft_strlen(src) : {%zu}\n", ft_strlen(src));
 	printf("strlen(src)    : {%zu}\n", strlen(src));
 

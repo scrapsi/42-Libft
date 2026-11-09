@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:44:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:21:51 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,7 @@ int	main(void)
 	char *src1;
 	char *src2;
 
-	src1 = "Hello World !";
+	src1 = ""Hello, World!"";
 	src2 = "Hello Zorld !";
 	printf("ft_memcmp(src1, src2, 10) : {%d}\n", ft_memcmp(src1, src2, 10));
 	printf("memcmp(src1, src2, 10)    : {%d}\n\n", memcmp(src1, src2, 10));
