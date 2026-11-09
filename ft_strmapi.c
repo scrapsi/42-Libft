@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:37:51 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 13:52:35 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 14:04:51 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 
 	index = 0;
 	lenght = ft_strlen(s);
-	if (!s || !f)
+	if (s == NULL || f == NULL)
 		return (NULL);
 	string = malloc(sizeof(char) * lenght + 1);
 	if (!string)
