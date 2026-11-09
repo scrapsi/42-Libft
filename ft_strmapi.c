@@ -6,12 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:37:51 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 14:04:51 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 15:37:09 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {

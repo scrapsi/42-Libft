@@ -6,9 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 14:57:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:58:41 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 15:36:15 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isalpha(int c)
 {

@@ -6,12 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 12:25:41 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 15:36:48 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 static int	ft_is_delemiter(char s, char c)
 {

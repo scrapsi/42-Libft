@@ -6,9 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:09:42 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:58:31 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 15:36:25 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isprint(int c)
 {

@@ -6,12 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:06:34 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/06 10:43:10 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/09 15:34:32 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {
@@ -32,7 +31,9 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	return (string);
 }
 
-/* int	main(void)
+/* #include <stdio.h>
+
+int	main(void)
 {
 	char *s1 = "test1";
 	char *s2 = "test2";
