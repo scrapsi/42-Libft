@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:01:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 15:36:12 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 14:45:03 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	ft_isalnum(int c)
 {
-	if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z'))
+	if (ft_isalpha(c) == 1)
 		return (1);
-	if (c >= '0' && c <= '9')
+	if (ft_isdigit == 1)
 		return (1);
 	return (0);
 }
