@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 08:23:25 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:13:16 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 char	*ft_substr(const char *s, unsigned int start, size_t len)
 {
-	char	*string;
 	size_t	size;
+	char	*string;
 
 	if (s == NULL)
 		return (NULL);

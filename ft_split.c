@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 14:40:13 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 17:00:56 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,13 +21,13 @@ static int	ft_is_delemiter(char s, char c)
 
 static int	ft_count_words(const char *s, char c)
 {
+	int	count;
 	int	index;
 	int	in_word;
-	int	count;
 
+	count = 0;
 	index = 0;
 	in_word = 0;
-	count = 0;
 	while (s[index])
 	{
 		if (s[index] && s[index] == c)
@@ -84,14 +84,14 @@ static void	ft_fill_tab(const char *s, char **tab, char c)
 char	**ft_split(char const *s, char c)
 {
 	char	**tab;
-	int		words;
 	int		index;
-	int		pos;
 	int		len;
+	int		pos;
+	int		words;
 
 	tab = malloc(sizeof(char *) * (words + 1));
 	words = ft_count_words(s, c);
-	if (!tab)
+	if (tab == NULL)
 		return (NULL);
 	index = 0;
 	pos = 0;
@@ -112,10 +112,10 @@ char	**ft_split(char const *s, char c)
 
 int	main(void)
 {
-	char	**tab;
-	int		index;
+	char **tab;
+	int index;
 
-	tab = ft_split("dqwdqwd qwdqwdqd qw uhd hqiud qhwd qpdwwd ", ' ');
+	tab = ft_split("          ", ' ');
 	index = 0;
 	while (tab[index])
 	{

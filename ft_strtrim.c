@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:22:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:30:24 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:13:08 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,10 +28,10 @@ static int	ft_in_set(char c, char const *set)
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	int		start;
+	char	*string;
 	int		end;
 	int		index;
-	char	*string;
+	int		start;
 
 	if (s1 == NULL || set == NULL)
 		return (NULL);

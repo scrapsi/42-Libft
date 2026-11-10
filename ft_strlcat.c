@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:11:10 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	index;
 	size_t	dst_len;
+	size_t	index;
 	size_t	src_len;
 
 	dst_len = 0;

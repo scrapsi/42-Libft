@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 15:05:03 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:11:34 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,17 +14,17 @@
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
-	size_t	i;
+	size_t	index;
 
-	i = 0;
+	index = 0;
 	if (size == 0)
 		return (ft_strlen(src));
-	while (src[i] && i < size - 1)
+	while (src[index] && index < size - 1)
 	{
-		dst[i] = src[i];
-		i++;
+		dst[index] = src[index];
+		index++;
 	}
-	dst[i] = '\0';
+	dst[index] = '\0';
 	return (ft_strlen(src));
 }
 
