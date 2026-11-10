@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 15:36:48 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 13:31:41 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,18 +26,18 @@ static int	ft_count_words(const char *s, char c)
 	int	count;
 
 	index = 0;
-	word = 1;
+	word = 0;
 	count = 0;
 	while (s[index])
 	{
-		while (s[index] && (ft_is_delemiter(s[index], c) == 0) && word == 1)
-		{
-			word = 0;
-			index++;
-		}
-		if (s[index] && ft_is_delemiter(s[index], c) == 1 && word == 0)
+		while (s[index] && (ft_is_delemiter(s[index], c) == 0) && word == 0)
 		{
 			word = 1;
+			index++;
+		}
+		if (s[index] && ft_is_delemiter(s[index], c) == 1 && word == 1)
+		{
+			word = 0;
 			count++;
 		}
 		index++;
