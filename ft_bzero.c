@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:05:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 15:04:44 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 15:49:48 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 void	ft_bzero(void *s, size_t n)
 {
-	unsigned char	*ptr;
 	size_t			index;
+	unsigned char	*ptr;
 
 	ptr = (unsigned char *)s;
 	index = 0;

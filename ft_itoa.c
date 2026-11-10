@@ -6,12 +6,23 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:23:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 15:48:37 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 16:07:43 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
+
+static int	ft_check_zero(char *tab, int n)
+{
+	if (n == 0)
+	{
+		tab[0] = '0';
+		tab[1] = '\0';
+		return (1);
+	}
+	return (0);
+}
 
 static int	ft_get_int_lenght(int n)
 {
@@ -35,17 +46,12 @@ static int	ft_get_int_lenght(int n)
 	}
 	return (lenght);
 }
-static char	*ft_insert_int_in_tab(char *tab, int n)
+
+static void	ft_insert_int_in_tab(char *tab, int n)
 {
 	int	index;
 
 	index = 0;
-	if (n == 0)
-	{
-		tab[0] = '0';
-		tab[1] = '\0';
-		return (tab);
-	}
 	if (n < 0)
 		n = -n;
 	while (n > 0)
@@ -53,7 +59,6 @@ static char	*ft_insert_int_in_tab(char *tab, int n)
 		tab[index++] = (n % 10) + 48;
 		n = n / 10;
 	}
-	return (tab);
 }
 
 static char	*ft_reverse_tab(char *tab, int n, int size)
@@ -88,9 +93,11 @@ char	*ft_itoa(int n)
 
 	size = ft_get_int_lenght(n);
 	ascii = malloc(sizeof(char) * size + 1);
-	if (!ascii)
+	if (ascii == NULL)
 		return (NULL);
-	ascii = ft_insert_int_in_tab(ascii, n);
+	if (ft_check_zero(ascii, n) == 1)
+		return (ascii);
+	ft_insert_int_in_tab(ascii, n);
 	ascii = ft_reverse_tab(ascii, n, size);
 	return (ascii);
 }
@@ -99,7 +106,10 @@ char	*ft_itoa(int n)
 
 int	main(void)
 {
-	printf("%s\n", ft_itoa(-42));
-	printf("%s\n", ft_itoa(0));
-	printf("%s\n", ft_itoa(42));
+	printf("size : {%d} : ", ft_get_int_lenght(-42));
+	printf("{%s}\n", ft_itoa(-42));
+	printf("size : {%d} : ", ft_get_int_lenght(0));
+	printf("{%s}\n", ft_itoa(0));
+	printf("size : {%d} : ", ft_get_int_lenght(42));
+	printf("{%s}\n", ft_itoa(42));
 } */
