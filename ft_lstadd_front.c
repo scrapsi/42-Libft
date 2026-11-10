@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 17:11:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:19:14 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/10 10:13:30 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,4 +14,6 @@
 
 void	ft_lstadd_front(t_list **lst, t_list *new)
 {
+	new->next = *lst;
+	*lst = new;
 }
