@@ -6,13 +6,13 @@
 #    By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/04 15:01:04 by baantoin          #+#    #+#              #
-#    Updated: 2026/11/11 14:25:27 by baantoin         ###   ########.fr        #
+#    Updated: 2026/11/11 14:26:52 by baantoin         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = libft.a
 
-CC = cc
+COMPILER = cc
 
 CFLAGS = -Wall -Wextra -Werror
 
@@ -39,7 +39,7 @@ $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
 
 %.o: %.c libft.h
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(COMPILER) $(CFLAGS) -c $< -o $@
 
 clean:
 	rm -f $(OBJS)
