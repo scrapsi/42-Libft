@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 08:23:25 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:13:16 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:08:37 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 char	*ft_substr(const char *s, unsigned int start, size_t len)
 {
 	size_t	size;
-	char	*string;
+	char	*str;
 
 	if (s == NULL)
 		return (NULL);
@@ -24,11 +24,11 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 	size = ft_strlen(s + start);
 	if (len > size)
 		len = size;
-	string = (char *)malloc(sizeof(char) * (len + 1));
-	if (!string)
+	str = (char *)malloc(sizeof(char) * (len + 1));
+	if (!str)
 		return (NULL);
-	ft_strlcpy(string, s + start, len + 1);
-	return (string);
+	ft_strlcpy(str, s + start, len + 1);
+	return (str);
 }
 
 /* #include <stdio.h>

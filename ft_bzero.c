@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:05:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:08:54 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:07:52 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,19 +15,19 @@
 void	ft_bzero(void *s, size_t n)
 {
 	unsigned char	*ptr;
-	size_t			index;
+	size_t			i;
 
 	ptr = (unsigned char *)s;
-	index = 0;
-	while (index < n)
+	i = 0;
+	while (i < n)
 	{
-		ptr[index] = '\0';
-		index++;
+		ptr[i] = '\0';
+		i++;
 	}
 }
 
 /* #include <stdio.h>
-#include <strings.h>
+#include <strs.h>
 
 int	main(void)
 {

@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 18:00:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/05 08:46:14 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:02:10 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,18 @@
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
-	size_t	index;
+	size_t	i;
 
-	index = 0;
-	while (index < n && s1[index] == s2[index])
+	i = 0;
+	while (i < n && s1[i] == s2[i])
 	{
-		if (s1[index] == '\0')
+		if (s1[i] == '\0')
 			return (0);
-		index++;
+		i++;
 	}
-	if (index == n)
+	if (i == n)
 		return (0);
-	return ((unsigned char)s1[index] - (unsigned char)s2[index]);
+	return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }
 
 /* #include <stdio.h>

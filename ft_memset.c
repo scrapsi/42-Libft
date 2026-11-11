@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:46:09 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:02:10 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,15 +16,15 @@ void	*ft_memset(void *s, int c, size_t n)
 {
 	unsigned char	*ptr;
 	unsigned char	value;
-	size_t			index;
+	size_t			i;
 
 	ptr = (unsigned char *)s;
 	value = (unsigned char)c;
-	index = 0;
-	while (index < n)
+	i = 0;
+	while (i < n)
 	{
-		ptr[index] = value;
-		index++;
+		ptr[i] = value;
+		i++;
 	}
 	return (s);
 }

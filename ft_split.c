@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 10:49:27 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:03:19 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,39 +15,39 @@
 static int	ft_count_words(const char *s, char c)
 {
 	int	count;
-	int	index;
+	int	i;
 	int	in_word;
 
 	count = 0;
-	index = 0;
+	i = 0;
 	in_word = 0;
-	while (s[index])
+	while (s[i])
 	{
-		if (s[index] && s[index] == c)
+		if (s[i] && s[i] == c)
 			in_word = 0;
-		if (s[index] && s[index] != c && in_word == 0)
+		if (s[i] && s[i] != c && in_word == 0)
 		{
 			in_word = 1;
 			count++;
 		}
-		index++;
+		i++;
 	}
 	return (count);
 }
 
-static int	ft_word_lenght(const char *s, char c, int *pos)
+static int	ft_word_len(const char *s, char c, int *pos)
 {
-	int	lenght;
+	int	len;
 
-	lenght = 0;
+	len = 0;
 	while (s[*pos] && s[*pos] == c)
 		(*pos)++;
 	while (s[*pos] && s[*pos] != c)
 	{
 		(*pos)++;
-		lenght++;
+		len++;
 	}
-	return (lenght);
+	return (len);
 }
 
 static void	ft_fill_tab(char **tab, const char *s, char c)
@@ -88,8 +88,8 @@ static char	**ft_free_tab(char **tab, int pos)
 char	**ft_split(char const *s, char c)
 {
 	char	**tab;
-	int		index;
-	int		lenght;
+	int		i;
+	int		len;
 	int		pos;
 	int		words;
 
@@ -99,17 +99,17 @@ char	**ft_split(char const *s, char c)
 	tab = malloc(sizeof(char *) * (words + 1));
 	if (!tab)
 		return (NULL);
-	index = 0;
+	i = 0;
 	pos = 0;
-	while (index < words)
+	while (i < words)
 	{
-		lenght = ft_word_lenght(s, c, &pos);
-		tab[index] = malloc(sizeof(char) * (lenght + 1));
-		if (!tab[index])
-			return (ft_free_tab(tab, index));
-		index++;
+		len = ft_word_len(s, c, &pos);
+		tab[i] = malloc(sizeof(char) * (len + 1));
+		if (!tab[i])
+			return (ft_free_tab(tab, i));
+		i++;
 	}
-	tab[index] = NULL;
+	tab[i] = NULL;
 	ft_fill_tab(tab, s, c);
 	return (tab);
 }
@@ -119,14 +119,14 @@ char	**ft_split(char const *s, char c)
 int	main(void)
 {
 	char **tab;
-	int index;
+	int i;
 
 	tab = ft_split("          ", ' ');
-	index = 0;
-	while (tab[index])
+	i = 0;
+	while (tab[i])
 	{
-		printf("tab[%d] = {%s}\n", index, tab[index]);
-		index++;
+		printf("tab[%d] = {%s}\n", i, tab[i]);
+		i++;
 	}
 	return (0);
 } */

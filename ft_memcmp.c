@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:44:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:05:49 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,18 +14,18 @@
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
-	unsigned char	*string1;
-	unsigned char	*string2;
-	size_t			index;
+	unsigned char	*n_s1;
+	unsigned char	*n_s2;
+	size_t			i;
 
-	string1 = (unsigned char *)s1;
-	string2 = (unsigned char *)s2;
-	index = 0;
-	while (index < n)
+	n_s1 = (unsigned char *)s1;
+	n_s2 = (unsigned char *)s2;
+	i = 0;
+	while (i < n)
 	{
-		if (string1[index] != string2[index])
-			return (string1[index] - string2[index]);
-		index++;
+		if (n_s1[i] != n_s2[i])
+			return (n_s1[i] - n_s2[i]);
+		i++;
 	}
 	return (0);
 }

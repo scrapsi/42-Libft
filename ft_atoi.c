@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 10:39:09 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:02:22 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,25 +21,25 @@ static int	isspace3(char c)
 
 int	ft_atoi(const char *nptr)
 {
-	int	index;
+	int	i;
 	int	sign;
 	int	result;
 
-	index = 0;
+	i = 0;
 	sign = 1;
 	result = 0;
-	while (isspace3(nptr[index]) == 1)
-		index++;
-	if (nptr[index] == '-' || nptr[index] == '+')
+	while (isspace3(nptr[i]) == 1)
+		i++;
+	if (nptr[i] == '-' || nptr[i] == '+')
 	{
-		if (nptr[index] == '-')
+		if (nptr[i] == '-')
 			sign = -sign;
-		index++;
+		i++;
 	}
-	while (nptr[index] >= '0' && nptr[index] <= '9')
+	while (nptr[i] >= '0' && nptr[i] <= '9')
 	{
-		result = result * 10 + ((nptr[index]) - '0');
-		index++;
+		result = result * 10 + ((nptr[i]) - '0');
+		i++;
 	}
 	return (result * sign);
 }

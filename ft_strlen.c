@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:12:03 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:03:19 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,14 @@
 
 size_t	ft_strlen(const char *s)
 {
-	size_t	lenght;
+	size_t	len;
 
-	lenght = 0;
-	while (s[lenght])
-		lenght++;
-	return (lenght);
+	len = 0;
+	if (!s)
+		return (0);
+	while (s[len])
+		len++;
+	return (len);
 }
 
 /* #include <stdio.h>

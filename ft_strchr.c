@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 16:31:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:10:32 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:02:10 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,16 @@
 
 char	*ft_strchr(const char *s, int c)
 {
-	int	index;
+	int	i;
 
-	index = 0;
-	while (s[index] != (char)c)
+	i = 0;
+	while (s[i] != (char)c)
 	{
-		if (s[index] == '\0')
+		if (s[i] == '\0')
 			return (NULL);
-		index++;
+		i++;
 	}
-	return ((char *)&s[index]);
+	return ((char *)&s[i]);
 }
 
 /* #include <stdio.h>

@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:10:02 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:11:50 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:07:52 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	return (NULL);
 }
 
-/* #include <bsd/string.h>
+/* #include <bsd/str.h>
 #include <stdio.h>
 
 int	main(void)

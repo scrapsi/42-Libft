@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:18:10 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 10:43:43 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:02:10 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,12 @@
 
 void	ft_putstr_fd(char *s, int fd)
 {
-	int	index;
+	int	i;
 
-	index = 0;
-	while (s[index])
+	i = 0;
+	while (s[i])
 	{
-		ft_putchar_fd(s[index], fd);
-		index++;
+		ft_putchar_fd(s[i], fd);
+		i++;
 	}
 }

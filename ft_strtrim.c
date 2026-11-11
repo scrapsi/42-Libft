@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:22:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:13:08 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:07:52 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,9 +28,9 @@ static int	ft_in_set(char c, char const *set)
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	char	*string;
+	char	*str;
 	int		end;
-	int		index;
+	int		i;
 	int		start;
 
 	if (s1 == NULL || set == NULL)
@@ -41,18 +41,18 @@ char	*ft_strtrim(char const *s1, char const *set)
 		start++;
 	while (end >= start && ft_in_set(s1[end], set))
 		end--;
-	string = malloc(end - start + 2);
-	if (!string)
+	str = malloc(end - start + 2);
+	if (!str)
 		return (NULL);
-	index = 0;
+	i = 0;
 	while (start <= end)
 	{
-		string[index] = s1[start];
-		index++;
+		str[i] = s1[start];
+		i++;
 		start++;
 	}
-	string[index] = '\0';
-	return (string);
+	str[i] = '\0';
+	return (str);
 }
 
 /* #include <stdio.h>

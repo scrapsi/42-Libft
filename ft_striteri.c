@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:52:57 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 10:30:47 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:09:47 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,12 @@
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
-	int	index;
+	int	i;
 
-	index = 0;
-	while (s[index])
+	i = 0;
+	while (s[i])
 	{
-		f(index, &s[index]);
-		index++;
+		f(i, &s[i]);
+		i++;
 	}
 }

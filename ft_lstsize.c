@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:15:26 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 10:29:33 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 14:03:19 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,15 @@
 
 unsigned int	ft_lstsize(t_list *lst)
 {
-	unsigned int	index;
+	unsigned int	i;
 
-	index = 0;
+	i = 0;
 	while (lst)
 	{
 		lst = lst->next;
-		index++;
+		i++;
 	}
-	return (index);
+	return (i);
 }
 
 /* #include <stdio.h>
@@ -35,5 +35,5 @@ int	main(void)
 	ft_lstadd_front(&head, ft_lstnew("A"));
 	ft_lstadd_front(&head, ft_lstnew("B"));
 	ft_lstadd_front(&head, ft_lstnew("C"));
-	printf("list lenght : {%d} nodes", ft_lstsize(head));
+	printf("list len : {%d} nodes", ft_lstsize(head));
 } */
