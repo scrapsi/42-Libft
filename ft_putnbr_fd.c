@@ -26,8 +26,14 @@ void	ft_putnbr_fd(int n, int fd)
 		ft_putnbr_fd(long_n / 10, fd);
 	ft_putchar_fd((long_n % 10) + 48, fd);
 }
+/* #include <stdio.h>
 
 int	main(void)
 {
 	ft_putnbr_fd(42, 1);
-}
+	printf("\n");
+	ft_putnbr_fd(-42, 1);
+	printf("\n");
+	ft_putnbr_fd(0, 1);
+	return (0);
+} */
