@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:19:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/09 17:09:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 10:35:41 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,16 +14,16 @@
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	unsigned char	*s;
-	unsigned char	*d;
+	unsigned char	*new_dest;
+	unsigned char	*new_src;
 	size_t			index;
 
-	d = (unsigned char *)dest;
-	s = (unsigned char *)src;
+	new_dest = (unsigned char *)dest;
+	new_src = (unsigned char *)src;
 	index = 0;
 	while (index < n)
 	{
-		d[index] = s[index];
+		new_dest[index] = new_src[index];
 		index++;
 	}
 	return (dest);
@@ -40,8 +40,8 @@ int	main(void)
 	src = ""Hello, World!"";
 	ft_memcpy(dest1, src, 5);
 	memcpy(dest2, src, 5);
-	printf("ft_memcpy(dest1, src, 5) : {%s}\n", dest1);
-	printf("memcpy(dest2, src, 5)    : {%s}\n", dest2);
+	printf("ft_memcpy(dest1, src, 5) : {%new_src}\n", dest1);
+	printf("memcpy(dest2, src, 5)    : {%new_src}\n", dest2);
 
 	return (0);
 } */
