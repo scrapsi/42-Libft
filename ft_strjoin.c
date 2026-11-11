@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:06:34 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:10:54 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 10:37:18 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,19 +15,19 @@
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	char	*string;
-	size_t	len1;
-	size_t	len2;
+	size_t	lenght1;
+	size_t	lenght2;
 
 	if (s1 == NULL || s2 == NULL)
 		return (NULL);
-	len1 = ft_strlen(s1);
-	len2 = ft_strlen(s2);
-	string = malloc(sizeof(char) * (len1 + len2 + 1));
+	lenght1 = ft_strlen(s1);
+	lenght2 = ft_strlen(s2);
+	string = malloc(sizeof(char) * (lenght1 + lenght2 + 1));
 	if (string == NULL)
 		return (NULL);
-	ft_memcpy(string, s1, len1);
-	ft_memcpy(string + len1, s2, len2);
-	string[len1 + len2] = '\0';
+	ft_memcpy(string, s1, lenght1);
+	ft_memcpy(string + lenght1, s2, lenght2);
+	string[lenght1 + lenght2] = '\0';
 	return (string);
 }
 

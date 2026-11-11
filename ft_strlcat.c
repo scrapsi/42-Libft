@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:11:10 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 10:38:04 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,24 +14,24 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t	dst_len;
 	size_t	index;
-	size_t	src_len;
+	size_t	lenght_dst;
+	size_t	lenght_src;
 
-	dst_len = 0;
-	while (dst_len < size && dst[dst_len])
-		dst_len++;
-	src_len = ft_strlen(src);
-	if (dst_len == size)
-		return (size + src_len);
+	lenght_dst = 0;
+	while (lenght_dst < size && dst[lenght_dst])
+		lenght_dst++;
+	lenght_src = ft_strlen(src);
+	if (lenght_dst == size)
+		return (size + lenght_src);
 	index = 0;
-	while (src[index] && (dst_len + index < size - 1))
+	while (src[index] && (lenght_dst + index < size - 1))
 	{
-		dst[dst_len + index] = src[index];
+		dst[lenght_dst + index] = src[index];
 		index++;
 	}
-	dst[dst_len + index] = '\0';
-	return (dst_len + src_len);
+	dst[lenght_dst + index] = '\0';
+	return (lenght_dst + lenght_src);
 }
 
 /* #include <bsd/string.h>
