@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 07:58:20 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 10:25:12 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ static int	ft_word_lenght(const char *s, char c, int *pos)
 	return (lenght);
 }
 
-static void	ft_fill_tab(const char *s, char **tab, char c)
+static void	ft_fill_tab(char **tab, const char *s, char c)
 {
 	int	i;
 	int	j;
@@ -74,12 +74,12 @@ static void	ft_fill_tab(const char *s, char **tab, char c)
 	}
 }
 
-static char	**ft_free_tab(char **tab, int n)
+static char	**ft_free_tab(char **tab, int pos)
 {
-	while (n > 0)
+	while (pos > 0)
 	{
-		n--;
-		free(tab[n]);
+		pos--;
+		free(tab[pos]);
 	}
 	free(tab);
 	return (NULL);
@@ -97,7 +97,7 @@ char	**ft_split(char const *s, char c)
 		return (NULL);
 	words = ft_count_words(s, c);
 	tab = malloc(sizeof(char *) * (words + 1));
-	if (tab == NULL)
+	if (!tab)
 		return (NULL);
 	index = 0;
 	pos = 0;
@@ -110,7 +110,7 @@ char	**ft_split(char const *s, char c)
 		index++;
 	}
 	tab[index] = NULL;
-	ft_fill_tab(s, tab, c);
+	ft_fill_tab(tab, s, c);
 	return (tab);
 }
 

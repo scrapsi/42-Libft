@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:23:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 21:33:40 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 10:20:51 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,27 +34,27 @@ static int	ft_get_int_lenght(long n)
 char	*ft_itoa(int n)
 {
 	char	*str;
-	long	nb;
+	long	long_n;
 	int		lenght;
 
-	nb = n;
-	lenght = ft_get_int_lenght(nb);
+	long_n = n;
+	lenght = ft_get_int_lenght(long_n);
 	str = malloc(sizeof(char) * (lenght + 1));
 	if (str == NULL)
 		return (NULL);
 	str[lenght] = '\0';
-	if (nb < 0)
+	if (long_n < 0)
 	{
 		str[0] = '-';
-		nb = -nb;
+		long_n = -long_n;
 	}
-	if (nb == 0)
+	if (long_n == 0)
 		str[0] = '0';
-	while (nb > 0)
+	while (long_n > 0)
 	{
 		lenght--;
-		str[lenght] = (nb % 10) + '0';
-		nb = nb / 10;
+		str[lenght] = (long_n % 10) + '0';
+		long_n = long_n / 10;
 	}
 	return (str);
 }
@@ -69,4 +69,8 @@ int	main(void)
 	printf("{%s}\n", ft_itoa(0));
 	printf("size : {%d} : ", ft_get_int_lenght(42));
 	printf("{%s}\n", ft_itoa(42));
+	printf("size : {%d} : ", ft_get_int_lenght(-2147483648));
+	printf("{%s}\n", ft_itoa(-2147483648));
+	printf("size : {%d} : ", ft_get_int_lenght(2147483647));
+	printf("{%s}\n", ft_itoa(2147483647));
 }
