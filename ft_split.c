@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 10:25:12 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 10:30:00 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,7 +89,7 @@ char	**ft_split(char const *s, char c)
 {
 	char	**tab;
 	int		index;
-	int		len;
+	int		lenght;
 	int		pos;
 	int		words;
 
@@ -103,8 +103,8 @@ char	**ft_split(char const *s, char c)
 	pos = 0;
 	while (index < words)
 	{
-		len = ft_word_lenght(s, c, &pos);
-		tab[index] = malloc(sizeof(char) * (len + 1));
+		lenght = ft_word_lenght(s, c, &pos);
+		tab[index] = malloc(sizeof(char) * (lenght + 1));
 		if (!tab[index])
 			return (ft_free_tab(tab, index));
 		index++;
