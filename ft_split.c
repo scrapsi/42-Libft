@@ -6,18 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 17:00:56 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 07:58:20 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-static int	ft_is_delemiter(char s, char c)
-{
-	if (s == c)
-		return (1);
-	return (0);
-}
 
 static int	ft_count_words(const char *s, char c)
 {
@@ -47,9 +40,9 @@ static int	ft_word_lenght(const char *s, char c, int *pos)
 	int	lenght;
 
 	lenght = 0;
-	while (s[*pos] && ft_is_delemiter(s[*pos], c) == 1)
+	while (s[*pos] && s[*pos] == c)
 		(*pos)++;
-	while (s[*pos] && ft_is_delemiter(s[*pos], c) == 0)
+	while (s[*pos] && s[*pos] != c)
 	{
 		(*pos)++;
 		lenght++;
@@ -68,9 +61,9 @@ static void	ft_fill_tab(const char *s, char **tab, char c)
 	while (tab[i])
 	{
 		j = 0;
-		while (s[k] && ft_is_delemiter(s[k], c))
+		while (s[k] && s[k] == c)
 			k++;
-		while (s[k] && !ft_is_delemiter(s[k], c))
+		while (s[k] && s[k] != c)
 		{
 			tab[i][j] = s[k];
 			j++;
@@ -81,6 +74,17 @@ static void	ft_fill_tab(const char *s, char **tab, char c)
 	}
 }
 
+static char	**ft_free_tab(char **tab, int n)
+{
+	while (n > 0)
+	{
+		n--;
+		free(tab[n]);
+	}
+	free(tab);
+	return (NULL);
+}
+
 char	**ft_split(char const *s, char c)
 {
 	char	**tab;
@@ -89,8 +93,10 @@ char	**ft_split(char const *s, char c)
 	int		pos;
 	int		words;
 
-	tab = malloc(sizeof(char *) * (words + 1));
+	if (!s)
+		return (NULL);
 	words = ft_count_words(s, c);
+	tab = malloc(sizeof(char *) * (words + 1));
 	if (tab == NULL)
 		return (NULL);
 	index = 0;
@@ -100,7 +106,7 @@ char	**ft_split(char const *s, char c)
 		len = ft_word_lenght(s, c, &pos);
 		tab[index] = malloc(sizeof(char) * (len + 1));
 		if (!tab[index])
-			return (NULL);
+			return (ft_free_tab(tab, index));
 		index++;
 	}
 	tab[index] = NULL;
