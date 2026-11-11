@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:30:40 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 15:05:49 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 16:20:13 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,14 @@
 
 t_list	*ft_lstlast(t_list *lst)
 {
-	while (lst)
-		lst = lst->next;
-	return (lst);
+	t_list	*c_node;
+
+	if (!lst)
+		return (NULL);
+	c_node = lst;
+	while (c_node->next != NULL)
+		c_node = c_node->next;
+	return (c_node);
 }
 
 /* #include <stdio.h>

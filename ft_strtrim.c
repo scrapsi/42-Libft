@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:22:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 15:18:58 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 17:20:55 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,8 +33,10 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		i;
 	int		start;
 
-	if (s1 == NULL || set == NULL)
+	if (s1 == NULL)
 		return (NULL);
+	if (set == NULL)
+		return (ft_strdup(s1));
 	start = 0;
 	end = ft_strlen(s1) - 1;
 	while (s1[start] && ft_in_set(s1[start], set))
@@ -46,11 +48,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 		return (NULL);
 	i = 0;
 	while (start <= end)
-	{
-		str[i] = s1[start];
-		i++;
-		start++;
-	}
+		str[i++] = s1[start++];
 	str[i] = '\0';
 	return (str);
 }

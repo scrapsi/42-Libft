@@ -6,7 +6,7 @@
 #    By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/04 15:01:04 by baantoin          #+#    #+#              #
-#    Updated: 2026/11/11 14:39:58 by baantoin         ###   ########.fr        #
+#    Updated: 2026/11/11 16:34:41 by baantoin         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,7 +27,7 @@ ADDITIONAL = ft_itoa.c ft_putchar_fd.c ft_putendl_fd.c ft_putnbr_fd.c \
 	ft_substr.c ft_striteri.c
 
 LIST =	ft_lstadd_back.c ft_lstadd_front.c ft_lstclear.c ft_lstdelone.c \
-	ft_lstlast.c ft_lstnew.c ft_lstsize.c
+	ft_lstlast.c ft_lstnew.c ft_lstsize.c ft_lstiter.c
 
 SRCS = ${LIBC} ${ADDITIONAL} ${LIST}
 

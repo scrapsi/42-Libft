@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 10:50:47 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 11:22:47 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 16:19:53 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,14 @@
 
 void	ft_lstadd_back(t_list **lst, t_list *new)
 {
-	t_list	*tmp;
+	t_list	*c_node;
 
-	tmp = *lst;
-	tmp = ft_lstlast(*lst);
-	tmp->next = new;
+	if (!*lst)
+	{
+		*lst = new;
+		return ;
+	}
+	c_node = *lst;
+	c_node = ft_lstlast(*lst);
+	c_node->next = new;
 }
