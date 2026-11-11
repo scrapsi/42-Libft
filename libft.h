@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 14:44:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 10:39:36 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 10:51:52 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,5 +63,6 @@ int					ft_toupper(int c);
 t_list				*ft_lstnew(void *content);
 void				ft_lstadd_front(t_list **lst, t_list *new);
 unsigned int		ft_lstsize(t_list *lst);
+void				ft_lstadd_back(t_list **lst, t_list *new);
 
 #endif
