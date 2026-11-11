@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 11:18:31 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 11:25:16 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 11:27:26 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 	tmp = *lst;
 	while (tmp)
 	{
-		ft_lstdelone(lst, del);
-		lst = tmp->next;
+		ft_lstdelone(tmp, del);
+		tmp = tmp->next;
 	}
 }
