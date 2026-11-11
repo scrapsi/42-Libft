@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 14:05:55 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 20:02:39 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,26 +16,15 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	unsigned char	*n_dest;
 	unsigned char	*n_src;
-	size_t			i;
 
+	if (dest <= src)
+		return (ft_memcpy(dest, src, n));
 	n_dest = (unsigned char *)dest;
 	n_src = (unsigned char *)src;
-	i = 0;
-	if (n_dest > n_src)
+	while (n > 0)
 	{
-		while (n > 0)
-		{
-			n--;
-			n_dest[n] = n_src[n];
-		}
-	}
-	else
-	{
-		while (i < n)
-		{
-			n_dest[i] = n_src[i];
-			i++;
-		}
+		n--;
+		n_dest[n] = n_src[n];
 	}
 	return (dest);
 }

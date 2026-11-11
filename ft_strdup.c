@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 13:29:24 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 14:07:52 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 20:01:13 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,22 +15,15 @@
 char	*ft_strdup(const char *s)
 {
 	char	*dup;
-	int		i;
-	int		len;
+	size_t	len;
 
 	if (!s)
 		return (NULL);
-	i = 0;
 	len = ft_strlen(s);
-	dup = malloc(sizeof(const char) * (len + 1));
+	dup = malloc(len + 1);
 	if (dup == NULL)
 		return (NULL);
-	while (i < len)
-	{
-		dup[i] = s[i];
-		i++;
-	}
-	dup[len] = '\0';
+	ft_memcpy(dup, s, len + 1);
 	return (dup);
 }
 

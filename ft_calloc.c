@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:54:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 15:16:32 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/11 19:55:35 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,10 +17,12 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	void	*tab;
 	size_t	tab_size;
 
+	if (nmemb == 0 || size == 0)
+		return (ft_strdup(""));
 	tab_size = nmemb * size;
-	if (nmemb != 0 && tab_size / nmemb != size)
+	if (tab_size / size != nmemb)
 		return (NULL);
-	tab = malloc(sizeof(size_t) * tab_size);
+	tab = malloc(tab_size);
 	if (tab == NULL)
 		return (NULL);
 	ft_bzero(tab, tab_size);
@@ -43,9 +45,6 @@ int	main(void)
 		ft_tab[2], ft_tab[3], ft_tab[4]);
 	printf("calloc    : {%d, %d, %d, %d, %d}\n\n", tab[0], tab[1], tab[2],
 		tab[3], tab[4]);
-
-	printf("ft_calloc(0, sizeof(int)) : {%p}\n", ft_calloc(0, sizeof(int)));
-	printf("calloc(0, sizeof(int))    : {%p}\n", calloc(0, sizeof(int)));
 
 	return (0);
 } */
