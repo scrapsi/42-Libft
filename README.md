@@ -8,4 +8,6 @@ We had to reproduce the function of the **Libc** + some **Additional** functions
 
 ***Instructions***
 
-To create the libft.a you have to run the following command -> **make** with will compile the and create an archive (libft.a) <br />
+To create the libft.a you have to run the following command : <br />
+**make** <br /> 
+witch will compile the and create an archive (libft.a) <br />
