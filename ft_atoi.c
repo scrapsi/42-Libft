@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 17:37:43 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/12 09:55:03 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,15 @@ static int	isspace3(char c)
 {
 	if ((c >= 9 && c <= 13) || (c == ' '))
 		return (1);
+	return (0);
+}
+
+static int	ft_check_ull(unsigned long long nb, int sign)
+{
+	if (nb > 9223372036854775807ULL && sign == 1)
+		return (-1);
+	if (nb > 9223372036854775808ULL && sign == -1)
+		return (0);
 	return (0);
 }
 
@@ -39,10 +48,8 @@ int	ft_atoi(const char *nptr)
 	while (nptr[i] >= '0' && nptr[i] <= '9')
 	{
 		result = result * 10 + (nptr[i] - '0');
-		if (result > 9223372036854775807ULL && sign == 1)
-			return (-1);
-		if (result > 9223372036854775808ULL && sign == -1)
-			return (0);
+		if (ft_check_ull(result, sign) == -1 || ft_check_ull(result, sign) == 1)
+			return (ft_check_ull(result, sign));
 		i++;
 	}
 	return ((int)(result * sign));
