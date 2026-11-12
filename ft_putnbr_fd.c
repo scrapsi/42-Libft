@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:21:42 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 19:45:45 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/12 10:00:07 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	long int	l_n;
+	long	l_n;
 
 	l_n = n;
 	if (l_n < 0)

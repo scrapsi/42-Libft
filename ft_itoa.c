@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:23:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 14:03:19 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/12 09:57:01 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,8 +34,8 @@ static int	ft_get_int_len(long n)
 char	*ft_itoa(int n)
 {
 	char	*str;
-	long	long_n;
 	int		len;
+	long	long_n;
 
 	long_n = n;
 	len = ft_get_int_len(long_n);

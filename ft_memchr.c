@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:33:31 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 14:02:10 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/12 09:59:00 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,9 +24,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	while (i < n)
 	{
 		if (ptr[i] == searched)
-		{
 			return (&ptr[i]);
-		}
 		i++;
 	}
 	return (NULL);
