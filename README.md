@@ -9,4 +9,4 @@ We had to reproduce the function of the **Libc** + some **Additional** functions
 ***Instructions***
 
 To create the libft.a you have to run the following command : **make** witch will compile the and create an archive (libft.a) <br />
-> **RUN:_** : make <br />
+> **RUN:** make <br />
