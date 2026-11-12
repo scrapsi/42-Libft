@@ -2,5 +2,6 @@
 
 ***Description***
 
-This project is the first project of 42 cursus, the goal is the create our own libft.h.
-We had to reproduce function of the **libc**.
+This project is the first project of 42 cursus, the goal is to create our own libft.h
+It is separated into 3 different parts: 1: Libc, 2: Additional, 3: Linked List.
+We had to reproduce the function of the **Libc** + some **Additional** functions and finally the **Linked List** part.
