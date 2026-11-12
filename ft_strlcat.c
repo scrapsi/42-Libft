@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 10:19:53 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/12 13:50:00 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,15 +18,13 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	l_dst;
 	size_t	l_src;
 
-	l_dst = 0;
-	if (!src)
-		return (ft_strlen(dst));
-	if (!dst)
-		return (ft_strlen(src));
-	while (l_dst < size && dst[l_dst])
-		l_dst++;
+	l_dst = ft_strlen(dst);
 	l_src = ft_strlen(src);
-	if (l_dst == size)
+	if (!src)
+		return (l_dst);
+	if (!dst)
+		return (l_src);
+	if (size <= l_dst)
 		return (size + l_src);
 	i = 0;
 	while (src[i] && (l_dst + i < size - 1))
@@ -43,9 +41,9 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 
 int	main(void)
 {
-	char dst[100] = "";
+	char dst[100] = "d";
 	const char src[100] = "salut";
-	char dst2[100] = "";
+	char dst2[100] = "d";
 	const char src2[100] = "salut";
 
 
