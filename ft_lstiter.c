@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 16:25:07 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 12:02:17 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/12 12:05:07 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,6 +59,5 @@ int	main(void)
 		printf("%d -> ", *(int *)(tmp->content));
 		tmp = tmp->next;
 	}
-	printf("NULL\n");
 	return (0);
 } */
