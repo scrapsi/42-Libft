@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 10:22:05 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/12 13:51:38 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,7 +52,7 @@ int	ft_atoi(const char *nptr)
 			return (ft_check_ull(result, sign));
 		i++;
 	}
-	return ((int)(result * sign));
+	return ((result * sign));
 }
 
 /* #include <stdio.h>
