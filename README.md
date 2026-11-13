@@ -1,71 +1,23 @@
-*This project has been created as part of the 42 curriculum by baantoin.*
+This project has been created as part of the 42 curriculum by baantoin.
 
 ## Description
 
-This project is the first project of the 42 curriculum. The goal is to create your own C library (`libft.a`) that includes numerous general-purpose functions useful for future C school assignments.
+This is the first project of the 42 cursus. The goal is to create a personal C library (libft.a) with useful functions.
 
-The library is divided into three parts:
+It has 3 parts:
+1. Libc functions (reimplemented with ft_ prefix)
+2. Additional functions
+3. Linked list functions
 
-1. **Libc functions** — Reimplementation of standard C library functions (with the `ft_` prefix).
-2. **Additional functions** — Custom utility functions for string handling, conversion, and output to file descriptors.
-3. **Linked list** — A set of functions to create and manipulate singly linked lists using a custom `t_list` structure.
+## Library
 
-By implementing these functions from scratch, the project helps understand how the standard library works and builds a personal toolkit for the rest of the curriculum.
+**Part 1 - Libc:** ft_isalpha, ft_isdigit, ft_isalnum, ft_isascii, ft_isprint, ft_strlen, ft_memset, ft_bzero, ft_memcpy, ft_memmove, ft_strlcpy, ft_strlcat, ft_toupper, ft_tolower, ft_strchr, ft_strrchr, ft_strncmp, ft_memchr, ft_memcmp, ft_strnstr, ft_atoi, ft_calloc, ft_strdup
 
-## Detailed Description of the Library
+**Part 2 - Additional:** ft_substr, ft_strjoin, ft_strtrim, ft_split, ft_itoa, ft_strmapi, ft_striteri, ft_putchar_fd, ft_putstr_fd, ft_putendl_fd, ft_putnbr_fd
 
-### Part 1 – Libc Functions
+**Part 3 - Linked list:** t_list structure + ft_lstnew, ft_lstadd_front, ft_lstsize, ft_lstlast, ft_lstadd_back, ft_lstdelone, ft_lstclear, ft_lstiter, ft_lstmap
 
-These functions must match the behavior of their libc counterparts (see man pages). Character classification functions return `1` if the condition is met, otherwise `0`.
+## Instructions
 
-**Character classification**
-- `ft_isalpha` – checks for alphabetic character
-- `ft_isdigit` – checks for digit (`0`–`9`)
-- `ft_isalnum` – checks for alphanumeric character
-- `ft_isascii` – checks for ASCII character (0–127)
-- `ft_isprint` – checks for printable character
-
-**String & memory**
-- `ft_strlen` – length of a string
-- `ft_memset` – fill memory with a constant byte
-- `ft_bzero` – zero a byte string
-- `ft_memcpy` – copy memory area
-- `ft_memmove` – copy memory area (handles overlapping)
-- `ft_strlcpy` – size-bounded string copy
-- `ft_strlcat` – size-bounded string concatenation
-- `ft_toupper` / `ft_tolower` – convert letter case
-- `ft_strchr` / `ft_strrchr` – locate character in string
-- `ft_strncmp` – compare two strings (n bytes)
-- `ft_memchr` – locate byte in memory
-- `ft_memcmp` – compare memory areas
-- `ft_strnstr` – locate a substring in a string
-- `ft_atoi` – convert string to integer
-
-**Allocation**
-- `ft_calloc` – allocate and zero-initialize memory
-- `ft_strdup` – duplicate a string
-
-### Part 2 – Additional Functions
-
-- `ft_substr` – extract a substring
-- `ft_strjoin` – concatenate two strings
-- `ft_strtrim` – trim characters from the start and end of a string
-- `ft_split` – split a string into an array using a delimiter
-- `ft_itoa` – convert an integer to a string
-- `ft_strmapi` – apply a function to each character of a string (with index)
-- `ft_striteri` – apply a function to each character of a string by address (with index)
-- `ft_putchar_fd` – write a character to a file descriptor
-- `ft_putstr_fd` – write a string to a file descriptor
-- `ft_putendl_fd` – write a string followed by a newline to a file descriptor
-- `ft_putnbr_fd` – write an integer to a file descriptor
-
-### Part 3 – Linked List
-
-Structure defined in `libft.h`:
-
-```c
-typedef struct s_list
-{
-    void            *content;
-    struct s_list   *next;
-}   t_list;
+```bash
+make
