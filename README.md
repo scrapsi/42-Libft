@@ -1,12 +1,23 @@
-*This project has been created as part of the 42 curriculum by baantoin*
+*This project has been created as part of the 42 curriculum by baantoin.*
 
-***Description***
+## Description
 
-This project is the first project of 42 cursus, the goal is to create our own libft.h <br />
-It is separated into 3 different parts: 1: Libc, 2: Additional, 3: Linked List. <br />
-We had to reproduce the function of the **Libc** + some **Additional** functions and finally the **Linked List** part. <br />
+This is the first project of the 42 curriculum. The goal is to create a personal C library (libft.a) with useful functions.
 
-***Instructions***
+It has 3 parts:
+1. Libc functions (reimplemented with ft_ prefix)
+2. Additional functions
+3. Linked list functions
 
-To create the libft.a you have to run the following command : **make** witch will compile the and create an archive (libft.a) <br />
-> **RUN:** make <br />
+## Library
+
+**Part 1 - Libc:** ft_isalpha, ft_isdigit, ft_isalnum, ft_isascii, ft_isprint, ft_strlen, ft_memset, ft_bzero, ft_memcpy, ft_memmove, ft_strlcpy, ft_strlcat, ft_toupper, ft_tolower, ft_strchr, ft_strrchr, ft_strncmp, ft_memchr, ft_memcmp, ft_strnstr, ft_atoi, ft_calloc, ft_strdup
+
+**Part 2 - Additional:** ft_substr, ft_strjoin, ft_strtrim, ft_split, ft_itoa, ft_strmapi, ft_striteri, ft_putchar_fd, ft_putstr_fd, ft_putendl_fd, ft_putnbr_fd
+
+**Part 3 - Linked list:** t_list structure + ft_lstnew, ft_lstadd_front, ft_lstsize, ft_lstlast, ft_lstadd_back, ft_lstdelone, ft_lstclear, ft_lstiter, ft_lstmap
+
+## Instructions
+
+```bash
+make
