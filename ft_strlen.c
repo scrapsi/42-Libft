@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:12:03 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 10:22:32 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:08:22 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,12 +25,13 @@ size_t	ft_strlen(const char *s)
 }
 
 /* #include <stdio.h>
+#include <string.h>
 
 int	main(void)
 {
-	char	*src;
+	char *src;
 
-	src = ""Hello, World!"";
+	src = "Hello, World!";
 	printf("ft_strlen(src) : {%zu}\n", ft_strlen(src));
 	printf("strlen(src)    : {%zu}\n", strlen(src));
 

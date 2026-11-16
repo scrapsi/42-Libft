@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 13:50:00 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:52:09 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,6 @@ int	main(void)
 	const char src[100] = "salut";
 	char dst2[100] = "d";
 	const char src2[100] = "salut";
-
 
 	printf("ft_strlcat   : {%zu}, dest :{%s}\n\n", ft_strlcat(dst2, src2, 10),
 		dst2);

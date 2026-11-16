@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 10:54:32 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 14:23:45 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:10:27 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,9 +29,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	return (tab);
 }
 
-/* #include "libft.h"
-#include <stdio.h>
-#include <stdlib.h>
+/* #include <stdio.h>
 
 int	main(void)
 {

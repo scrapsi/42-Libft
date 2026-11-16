@@ -6,12 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:23:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 09:57:01 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:12:16 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 static int	ft_get_int_len(long n)
 {
@@ -73,4 +72,6 @@ int	main(void)
 	printf("{%s}\n", ft_itoa(-2147483648));
 	printf("size : {%d} : ", ft_get_int_len(2147483647));
 	printf("{%s}\n", ft_itoa(2147483647));
+
+	return (0);
 } */

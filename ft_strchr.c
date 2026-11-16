@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 16:31:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 14:30:56 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:27:54 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,16 +27,15 @@ char	*ft_strchr(const char *s, int c)
 }
 
 /* #include <stdio.h>
+#include <string.h>
 
 int	main(void)
 {
-	printf("ft_strchr(\""Hello, World!"\", 'o')\n");
-	printf("ft_strchr : {%s}\n", ft_strchr(""Hello, World!"", 'o'));
-	printf("strchr    : {%s}\n\n", strchr(""Hello, World!"", 'o'));
+	printf("ft_strchr : {%s}\n", ft_strchr("Hello, World!", 'o'));
+	printf("strchr    : {%s}\n\n", strchr("Hello, World!", 'o'));
 
-	printf("ft_strchr(\""Hello, World!"\", '\\0')\n");
-	printf("ft_strchr : {%s}\n", ft_strchr(""Hello, World!"", '\0'));
-	printf("strchr    : {%s}\n", strchr(""Hello, World!"", '\0'));
+	printf("ft_strchr : {%s}\n", ft_strchr("Hello, World!", '\0'));
+	printf("strchr    : {%s}\n", strchr("Hello, World!", '\0'));
 
 	return (0);
 } */

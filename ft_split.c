@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 14:03:19 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:25:28 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -121,7 +121,7 @@ int	main(void)
 	char **tab;
 	int i;
 
-	tab = ft_split("          ", ' ');
+	tab = ft_split("   dqd yqudq yudq dqw dzjsid mzo dqw  ", 'd');
 	i = 0;
 	while (tab[i])
 	{

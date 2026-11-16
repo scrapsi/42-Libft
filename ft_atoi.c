@@ -6,11 +6,9 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 13:52:09 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:08:01 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 static int	isspace3(char c)
 {

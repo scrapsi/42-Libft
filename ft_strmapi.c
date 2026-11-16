@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:37:51 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 20:06:02 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:00:19 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,3 +33,19 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	str[i] = '\0';
 	return (str);
 }
+
+/* #include <stdio.h>
+
+char	ft_replace(unsigned int i, char tab)
+{
+	tab = '1';
+	return (tab);
+}
+
+int	main(void)
+{
+	char src[100] = "bonjour";
+	printf("%s", ft_strmapi(src, &ft_replace));
+
+	return (0);
+} */

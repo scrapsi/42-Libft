@@ -6,11 +6,9 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 14:57:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 15:06:19 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:07:34 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 static int	ft_is_lowercase(int c)
 {

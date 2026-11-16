@@ -6,11 +6,9 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:07:57 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 10:33:54 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:07:31 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isascii(int c)
 {

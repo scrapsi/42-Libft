@@ -6,11 +6,9 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 16:27:34 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 16:16:30 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 14:06:40 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_toupper(int c)
 {

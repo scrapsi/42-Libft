@@ -6,11 +6,9 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:00:34 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/10 14:44:10 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:08:26 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isdigit(int c)
 {

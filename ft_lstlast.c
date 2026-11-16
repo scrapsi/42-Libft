@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:30:40 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 12:04:28 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 14:06:06 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,11 +33,8 @@ int	main(void)
 
 	head = NULL;
 	last = ft_lstlast(head);
-	printf("last %p", (void*)last);
+	printf("last %p\n", (void *)last);
 	ft_lstadd_front(&head, ft_lstnew("A"));
 	last = ft_lstlast(head);
-	printf("last %p", (void*)last);
-	//ft_lstadd_front(&head, ft_lstnew("B"));
-	//ft_lstadd_front(&head, ft_lstnew("C"));
-	//printf("%c", (char)ft_lstlast(head));
+	printf("last %p", (void *)last);
 } */

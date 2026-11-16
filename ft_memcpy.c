@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:19:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/11 14:04:31 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:15:39 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,7 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 }
 
 /* #include <stdio.h>
+#include <string.h>
 
 int	main(void)
 {
@@ -37,11 +38,11 @@ int	main(void)
 	char dest1[100];
 	char dest2[100];
 
-	src = ""Hello, World!"";
+	src = "Hello, World!";
 	ft_memcpy(dest1, src, 5);
 	memcpy(dest2, src, 5);
-	printf("ft_memcpy(dest1, src, 5) : {%n_src}\n", dest1);
-	printf("memcpy(dest2, src, 5)    : {%n_src}\n", dest2);
+	printf("ft_memcpy(dest1, src, 5) : {%s}\n", dest1);
+	printf("memcpy(dest2, src, 5)    : {%s}\n", dest2);
 
 	return (0);
 } */

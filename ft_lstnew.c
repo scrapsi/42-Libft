@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:52:49 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 11:44:12 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 15:18:43 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ t_list	*ft_lstnew(void *content)
 int	main(void)
 {
 	int content1 = 1;
-	t_list *node1 = ft_lstnew(&content1)        ;
+	t_list *node1 = ft_lstnew(&content1);
 
 	char *content2 = "Hello, World!";
 	t_list *node2 = ft_lstnew(content2);

@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:44:30 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 09:59:07 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:14:31 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,13 +31,14 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 }
 
 /* #include <stdio.h>
+#include <string.h>
 
 int	main(void)
 {
 	char *src1;
 	char *src2;
 
-	src1 = ""Hello, World!"";
+	src1 = "Hello, World!";
 	src2 = "Hello Zorld !";
 	printf("ft_memcmp(src1, src2, 10) : {%d}\n", ft_memcmp(src1, src2, 10));
 	printf("memcmp(src1, src2, 10)    : {%d}\n\n", memcmp(src1, src2, 10));

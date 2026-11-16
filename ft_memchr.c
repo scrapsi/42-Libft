@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 10:33:31 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 09:59:00 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:08:51 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,12 +31,13 @@ void	*ft_memchr(const void *s, int c, size_t n)
 }
 
 /* #include <stdio.h>
+#include <string.h>
 
 int	main(void)
 {
 	char *src;
 
-	src = ""Hello, World!"";
+	src = "Hello, World!";
 	printf("ft_memchr(src, 'o', 5) : {%p}\n", ft_memchr(src, 'o', 5));
 	printf("memchr(src, 'o', 5)    : {%p}\n\n", memchr(src, 'o', 5));
 

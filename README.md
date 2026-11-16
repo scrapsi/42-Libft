@@ -5,7 +5,7 @@ This project has been created as part of the 42 curriculum by baantoin.
 This is the first project of the 42 cursus. The goal is to create a personal C library (libft.a) with useful functions.
 
 It has 3 parts:
-1. Libc functions
+1. Libc functions (reimplemented with ft_ prefix)
 2. Additional functions
 3. Linked list functions
 
@@ -18,6 +18,12 @@ It has 3 parts:
 **Part 3 - Linked list:** t_list structure + ft_lstnew, ft_lstadd_front, ft_lstsize, ft_lstlast, ft_lstadd_back, ft_lstdelone, ft_lstclear, ft_lstiter, ft_lstmap
 
 ## Instructions
-
 ```bash
 make
+```
+
+In the addition to make you can use the following commands: all clean fclean re.
+
+## Resources
+
+The man pages were very useful to find the original functions' prototype and also to understand the function behaviour or the return values.

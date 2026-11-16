@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:37:53 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 09:48:19 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 09:16:35 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,11 +30,12 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 }
 
 /* #include <stdio.h>
+#include <string.h>
 
 int	main(void)
 {
-	char n_s1[] = ""Hello, World!"";
-	char n_s2[] = ""Hello, World!"";
+	char n_s1[] = "Hello, World!";
+	char n_s2[] = "Hello, World!";
 	char *dest1;
 	char *src1;
 	char *dest2;
@@ -46,8 +47,8 @@ int	main(void)
 	src2 = n_s2;
 	ft_memmove(dest1, src1, 5);
 	memmove(dest2, src2, 5);
-	printf("ft_memmove(dest1, src1, 5) : {%n_src}\n", n_s1);
-	printf("memmove(dest2, src2, 5)    : {%n_src}\n", n_s2);
+	printf("ft_memmove(dest1, src1, 5) : {%s}\n", n_s1);
+	printf("memmove(dest2, src2, 5)    : {%s}\n", n_s2);
 
 	return (0);
 } */

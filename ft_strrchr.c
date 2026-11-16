@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 17:47:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/12 14:27:06 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/11/16 10:02:45 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,10 +29,11 @@ char	*ft_strrchr(const char *s, int c)
 }
 
 /* #include <stdio.h>
+#include <string.h>
 
 int	main(void)
 {
-	char *s = ""Hello, World!"";
+	char *s = "Hello, World!";
 
 	printf("ft_strrchr(s, 'o')  : %s\n", ft_strrchr(s, 'o'));
 	printf("strrchr(s, 'o')     : %s\n\n", strrchr(s, 'o'));
