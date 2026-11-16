@@ -27,3 +27,5 @@ In the addition to make you can use the following commands: all clean fclean re.
 ## Resources
 
 The man pages were very useful to find the original functions' prototype and also to understand the function behaviour or the return values.
+
+:trollface:
