@@ -5,7 +5,7 @@ This project has been created as part of the 42 curriculum by baantoin.
 This is the first project of the 42 cursus. The goal is to create a personal C library (libft.a) with useful functions.
 
 It has 3 parts:
-1. Libc functions (reimplemented with ft_ prefix)
+1. Libc functions
 2. Additional functions
 3. Linked list functions
 
