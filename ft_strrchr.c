@@ -1,15 +1,3 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strrchr.c                                       :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/03 17:47:14 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/16 10:02:45 by baantoin         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include "libft.h"
 
 char	*ft_strrchr(const char *s, int c)
@@ -27,22 +15,3 @@ char	*ft_strrchr(const char *s, int c)
 	}
 	return (NULL);
 }
-
-/* #include <stdio.h>
-#include <string.h>
-
-int	main(void)
-{
-	char *s = "Hello, World!";
-
-	printf("ft_strrchr(s, 'o')  : %s\n", ft_strrchr(s, 'o'));
-	printf("strrchr(s, 'o')     : %s\n\n", strrchr(s, 'o'));
-
-	printf("ft_strrchr(s, 'z')  : %s\n", ft_strrchr(s, 'z'));
-	printf("strrchr(s, 'z')     : %s\n\n", strrchr(s, 'z'));
-
-	printf("ft_strrchr(s, '\\0') : %s\n", ft_strrchr(s, '\0'));
-	printf("strrchr(s, '\\0')    : %s\n", strrchr(s, '\0'));
-
-	return (0);
-} */

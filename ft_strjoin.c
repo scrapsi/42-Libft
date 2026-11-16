@@ -1,15 +1,3 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strjoin.c                                       :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 17:06:34 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/16 09:51:35 by baantoin         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include "libft.h"
 
 char	*ft_strjoin(char const *s1, char const *s2)
@@ -32,13 +20,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	str[l_s1 + l_s2] = '\0';
 	return (str);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	char *s1 = "test1";
-	char *s2 = "test2";
-
-	printf("both : {%s}", ft_strjoin(s1, s2));
-} */

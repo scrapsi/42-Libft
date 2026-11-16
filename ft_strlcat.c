@@ -1,15 +1,3 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strlcat.c                                       :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/16 09:52:09 by baantoin         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include "libft.h"
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
@@ -35,20 +23,3 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[l_dst + i] = '\0';
 	return (l_dst + l_src);
 }
-
-/* #include <bsd/string.h>
-#include <stdio.h>
-
-int	main(void)
-{
-	char dst[100] = "d";
-	const char src[100] = "salut";
-	char dst2[100] = "d";
-	const char src2[100] = "salut";
-
-	printf("ft_strlcat   : {%zu}, dest :{%s}\n\n", ft_strlcat(dst2, src2, 10),
-		dst2);
-	printf("strlcat      : {%zu}, dest :{%s}\n\n", strlcat(dst, src, 10), dst);
-
-	return (0);
-} */

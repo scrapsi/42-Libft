@@ -1,15 +1,3 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_itoa.c                                          :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 12:23:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/16 09:12:16 by baantoin         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include "libft.h"
 
 static int	ft_get_int_len(long n)
@@ -57,21 +45,3 @@ char	*ft_itoa(int n)
 	}
 	return (str);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	printf("size : {%d} : ", ft_get_int_len(-42));
-	printf("{%s}\n", ft_itoa(-42));
-	printf("size : {%d} : ", ft_get_int_len(0));
-	printf("{%s}\n", ft_itoa(0));
-	printf("size : {%d} : ", ft_get_int_len(42));
-	printf("{%s}\n", ft_itoa(42));
-	printf("size : {%d} : ", ft_get_int_len(-2147483648));
-	printf("{%s}\n", ft_itoa(-2147483648));
-	printf("size : {%d} : ", ft_get_int_len(2147483647));
-	printf("{%s}\n", ft_itoa(2147483647));
-
-	return (0);
-} */
