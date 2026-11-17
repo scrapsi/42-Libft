@@ -19,11 +19,29 @@ The project is split into three parts:
 
 **Part 1 - Libc functions**
 
-- Character checks: `ft_isalpha`, `ft_isdigit`, `ft_isalnum`, `ft_isascii`, `ft_isprint`
-- Character conversion: `ft_toupper`, `ft_tolower`
-- String: `ft_strlen`, `ft_strchr`, `ft_strrchr`, `ft_strncmp`, `ft_strnstr`, `ft_strlcpy`, `ft_strlcat`, `ft_strdup`
-- Memory: `ft_memset`, `ft_bzero`, `ft_memcpy`, `ft_memmove`, `ft_memchr`, `ft_memcmp`, `ft_calloc`
-- Conversion: `ft_atoi`
+- `ft_isalpha`
+- `ft_isdigit`
+- `ft_isalnum`
+- `ft_isascii`
+- `ft_isprint`
+- `ft_strlen`
+- `ft_memset`
+- `ft_bzero`
+- `ft_memcpy`
+- `ft_memmove`
+- `ft_strlcpy`
+- `ft_strlcat`
+- `ft_toupper`
+- `ft_tolower`
+- `ft_strchr`
+- `ft_strrchr`
+- `ft_strncmp`
+- `ft_memchr`
+- `ft_memcmp`
+- `ft_strnstr`
+- `ft_atoi`
+- `ft_calloc`
+- `ft_strdup`
 
 **Part 2 - Additional functions**
 
@@ -80,16 +98,6 @@ To create the library (`libft.a`):
 
 ```bash
 make
-```
-
-To use it in a program, include the header and link the library:
-
-```c
-#include "libft.h"
-```
-
-```bash
-cc -Wall -Wextra -Werror main.c -L. -lft -o my_program
 ```
 
 ## Resources
