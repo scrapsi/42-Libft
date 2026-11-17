@@ -29,19 +29,19 @@ The project is split into three parts:
 
 **Part 2 - Additional functions**
 
-| Function | Description |
-| --- | --- |
-| `ft_substr` | Returns a substring of a string (allocated). |
-| `ft_strjoin` | Concatenates two strings into a new one. |
-| `ft_strtrim` | Removes a set of characters from the start and end of a string. |
-| `ft_split` | Splits a string into a NULL-terminated array using a delimiter character. |
-| `ft_itoa` | Converts an integer to a string. |
-| `ft_strmapi` | Applies a function to each character (with index) and returns a new string. |
-| `ft_striteri` | Applies a function to each character (with index) in place. |
-| `ft_putchar_fd` | Writes a character to a file descriptor. |
-| `ft_putstr_fd` | Writes a string to a file descriptor. |
-| `ft_putendl_fd` | Writes a string followed by a newline to a file descriptor. |
-| `ft_putnbr_fd` | Writes an integer to a file descriptor. |
+| Function
+| --- |
+| `ft_substr` | 
+| `ft_strjoin` |
+| `ft_strtrim` |
+| `ft_split` |
+| `ft_itoa` |
+| `ft_strmapi` |
+| `ft_striteri` |
+| `ft_putchar_fd` |
+| `ft_putstr_fd` |
+| `ft_putendl_fd` |
+| `ft_putnbr_fd` |
 
 **Part 3 - Linked lists**
 
@@ -53,17 +53,17 @@ typedef struct s_list
 }	t_list;
 ```
 
-| Function
-| --- | --- |
-| `ft_lstnew` 
-| `ft_lstadd_front` 
-| `ft_lstadd_back` 
-| `ft_lstsize` 
-| `ft_lstlast` 
-| `ft_lstdelone` 
-| `ft_lstclear`
-| `ft_lstiter`
-| `ft_lstmap`
+## Functions:
+
+ft_lstnew
+ft_lstadd_front
+ft_lstadd_back
+ft_lstsize
+ft_lstlast
+ft_lstdelone
+ft_lstclear
+ft_lstiter
+ft_lstmap
 
 ## Instructions
 
