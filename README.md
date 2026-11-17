@@ -30,7 +30,6 @@ The project is split into three parts:
 **Part 2 - Additional functions**
 
 | Function
-| --- |
 | `ft_substr` | 
 | `ft_strjoin` |
 | `ft_strtrim` |
