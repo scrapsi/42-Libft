@@ -1,59 +1,49 @@
 *This project has been created as part of the 42 curriculum by baantoin.*
 
-```
- ██╗     ██╗██████╗ ███████╗████████╗
- ██║     ██║██╔══██╗██╔════╝╚══██╔══╝
- ██║     ██║██████╔╝█████╗     ██║
- ██║     ██║██╔══██╗██╔══╝     ██║
- ███████╗██║██████╔╝██║        ██║
- ╚══════╝╚═╝╚═════╝ ╚═╝        ╚═╝
-   your very first own C library
-```
+# Libft
 
-![language](https://img.shields.io/badge/language-C-blue?style=for-the-badge&logo=c)
-![school](https://img.shields.io/badge/42-Lyon-black?style=for-the-badge)
-![norm](https://img.shields.io/badge/norminette-passing-brightgreen?style=for-the-badge)
-![functions](https://img.shields.io/badge/functions-43-orange?style=for-the-badge)
-![leaks](https://img.shields.io/badge/leaks-0-success?style=for-the-badge)
+## Description
 
----
+Libft is my first C library, built as part of the 42 curriculum. The goal is to
+reimplement a set of standard libc functions, add a few useful utility
+functions, and provide basic linked list helpers. The library is compiled into
+a static archive, `libft.a`, that I can reuse in my future 42 projects.
 
-## 📖 Description
+The project is split into three parts:
 
-**libft** is the first project of the 42 cursus. The goal: build my own C library (`libft.a`) packed with the functions I will reuse in every future project.
+1. **Libc functions**: reimplementations of standard functions, prefixed with `ft_`.
+2. **Additional functions**: string, memory and output utilities that are not in the libc or exist in a different form.
+3. **Linked list functions**: a small API to manipulate singly linked lists (`t_list`).
 
-The library is split into **3 parts**:
+### Library content
 
-| Part | Content | Count |
-|------|---------|-------|
-| 🧱 **1 – Libc** | Re-implementations of standard functions (`ft_` prefix) | 23 |
-| 🛠️ **2 – Additional** | Useful functions missing from the libc | 11 |
-| 🔗 **3 – Linked list** | `t_list` structure + list utilities | 9 |
-
----
-
-## 📚 Library
-
-### 🧱 Part 1 — Libc
+**Part 1 - Libc functions**
 
 | Category | Functions |
-|----------|-----------|
-| 🔤 Character checks | `ft_isalpha` `ft_isdigit` `ft_isalnum` `ft_isascii` `ft_isprint` |
-| 🔠 Case conversion | `ft_toupper` `ft_tolower` |
-| 📏 Strings | `ft_strlen` `ft_strlcpy` `ft_strlcat` `ft_strchr` `ft_strrchr` `ft_strncmp` `ft_strnstr` `ft_strdup` |
-| 🧠 Memory | `ft_memset` `ft_bzero` `ft_memcpy` `ft_memmove` `ft_memchr` `ft_memcmp` `ft_calloc` |
-| 🔢 Conversion | `ft_atoi` |
+| --- | --- |
+| Character checks | `ft_isalpha`, `ft_isdigit`, `ft_isalnum`, `ft_isascii`, `ft_isprint` |
+| Character conversion | `ft_toupper`, `ft_tolower` |
+| String | `ft_strlen`, `ft_strchr`, `ft_strrchr`, `ft_strncmp`, `ft_strnstr`, `ft_strlcpy`, `ft_strlcat`, `ft_strdup` |
+| Memory | `ft_memset`, `ft_bzero`, `ft_memcpy`, `ft_memmove`, `ft_memchr`, `ft_memcmp`, `ft_calloc` |
+| Conversion | `ft_atoi` |
 
-### 🛠️ Part 2 — Additional
+**Part 2 - Additional functions**
 
-| Category | Functions |
-|----------|-----------|
-| ✂️ Strings | `ft_substr` `ft_strjoin` `ft_strtrim` `ft_split` |
-| 🔁 Iteration | `ft_strmapi` `ft_striteri` |
-| 🔢 Conversion | `ft_itoa` |
-| 🖨️ Output | `ft_putchar_fd` `ft_putstr_fd` `ft_putendl_fd` `ft_putnbr_fd` |
+| Function | Description |
+| --- | --- |
+| `ft_substr` | Returns a substring of a string (allocated). |
+| `ft_strjoin` | Concatenates two strings into a new one. |
+| `ft_strtrim` | Removes a set of characters from the start and end of a string. |
+| `ft_split` | Splits a string into a NULL-terminated array using a delimiter character. |
+| `ft_itoa` | Converts an integer to a string. |
+| `ft_strmapi` | Applies a function to each character (with index) and returns a new string. |
+| `ft_striteri` | Applies a function to each character (with index) in place. |
+| `ft_putchar_fd` | Writes a character to a file descriptor. |
+| `ft_putstr_fd` | Writes a string to a file descriptor. |
+| `ft_putendl_fd` | Writes a string followed by a newline to a file descriptor. |
+| `ft_putnbr_fd` | Writes an integer to a file descriptor. |
 
-### 🔗 Part 3 — Linked list
+**Part 3 - Linked lists**
 
 ```c
 typedef struct s_list
@@ -63,71 +53,58 @@ typedef struct s_list
 }	t_list;
 ```
 
-```mermaid
-graph LR
-    A["content | next"] --> B["content | next"] --> C["content | next"] --> D(("NULL"))
-```
+| Function | Description |
+| --- | --- |
+| `ft_lstnew` | Creates a new node. |
+| `ft_lstadd_front` | Adds a node at the beginning of the list. |
+| `ft_lstadd_back` | Adds a node at the end of the list. |
+| `ft_lstsize` | Counts the nodes in the list. |
+| `ft_lstlast` | Returns the last node. |
+| `ft_lstdelone` | Frees one node and its content using `del`. |
+| `ft_lstclear` | Frees a node and all its successors, then sets the list pointer to NULL. |
+| `ft_lstiter` | Applies a function to the content of each node. |
+| `ft_lstmap` | Creates a new list by applying a function to each node's content. |
 
-| Category | Functions |
-|----------|-----------|
-| ➕ Create / add | `ft_lstnew` `ft_lstadd_front` `ft_lstadd_back` |
-| 🔍 Inspect | `ft_lstsize` `ft_lstlast` |
-| 🗑️ Free | `ft_lstdelone` `ft_lstclear` |
-| 🔄 Apply | `ft_lstiter` `ft_lstmap` |
+## Instructions
 
----
+### Requirements
 
-## ⚙️ Instructions
+- A C compiler (`cc`)
+- `make`
+- `ar`
 
-### Build
+### Compilation
+
+From the root of the repository:
 
 ```bash
-make
+make        # builds libft.a
+make clean  # removes object files
+make fclean # removes object files and libft.a
+make re     # rebuilds everything from scratch
 ```
 
-Produces `libft.a` in the project root.
+All files are compiled with `-Wall -Wextra -Werror`.
 
-### Makefile rules
+### Usage
 
-| Rule | Effect |
-|------|--------|
-| `make` / `make all` | 🏗️ Compile the library |
-| `make clean` | 🧹 Remove object files |
-| `make fclean` | 💥 Remove object files **and** `libft.a` |
-| `make re` | ♻️ `fclean` + `all` |
-
-### Use it in your project
+Include the header in your code:
 
 ```c
 #include "libft.h"
-
-int main(void)
-{
-	char	*s;
-
-	s = ft_strjoin("Hello, ", "42 Lyon!");
-	ft_putendl_fd(s, 1);
-	free(s);
-	return (0);
-}
 ```
+
+Then compile your program and link it with the library:
 
 ```bash
-cc -Wall -Wextra -Werror main.c -L. -lft -o demo && ./demo
+cc -Wall -Wextra -Werror main.c -L. -lft -o my_program
 ```
 
----
+## Resources
 
-## 🧾 Resources
+- `man 3` pages for each reimplemented function (`man 3 strlen`, `man 3 memmove`, etc.)
+- Internet research online 
 
-- 📘 **man pages** (`man 3 strlcpy`, `man 3 memmove`, ...) — extremely useful to get the original prototypes, understand each function's behaviour, and check return values.
-- 🧪 Own test files and edge cases (`NULL`, empty strings, `INT_MIN`, overlapping memory).
-- 🔎 `valgrind` / `-fsanitize=address` to hunt leaks and invalid accesses.
+### Use of AI
 
-### 🤖 AI usage
-
-> ✏️ *Fill this in honestly: state whether AI was used, for which tasks (e.g. explaining concepts, generating test cases), and which parts of the project it touched.*
-
----
-
-<p align="center"><i>Made with ☕ and segfaults by baantoin — 42 Lyon</i></p>
+Ai was mainly used to understand some case in function that, sometimes to explain and understand how things are done. Also whuke testing function creating some case that can break function (in main most of the time) it help to fix some edge case.
