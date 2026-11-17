@@ -1,7 +1,6 @@
 NAME = libft.a
 
-COMPILER = cc
-
+CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
 LIBC = ft_atoi.c ft_bzero.c ft_calloc.c ft_isalnum.c ft_isalpha.c \
@@ -15,9 +14,9 @@ ADDITIONAL = ft_itoa.c ft_putchar_fd.c ft_putendl_fd.c ft_putnbr_fd.c \
 	ft_strtrim.c ft_substr.c
 
 LIST = ft_lstadd_back.c ft_lstadd_front.c ft_lstclear.c ft_lstdelone.c \
-	ft_lstiter.c ft_lstlast.c ft_lstmap.c ft_lstnew.c ft_lstsize.c 
+	ft_lstiter.c ft_lstlast.c ft_lstmap.c ft_lstnew.c ft_lstsize.c
 
-SRCS = ${LIBC} ${ADDITIONAL} ${LIST}
+SRCS = $(LIBC) $(ADDITIONAL) $(LIST)
 
 OBJS = $(SRCS:.c=.o)
 
@@ -27,7 +26,7 @@ $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
 
 %.o: %.c libft.h
-	$(COMPILER) $(CFLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
 	rm -f $(OBJS)
