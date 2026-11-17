@@ -53,27 +53,19 @@ typedef struct s_list
 }	t_list;
 ```
 
-| Function | Description |
+| Function
 | --- | --- |
-| `ft_lstnew` | Creates a new node. |
-| `ft_lstadd_front` | Adds a node at the beginning of the list. |
-| `ft_lstadd_back` | Adds a node at the end of the list. |
-| `ft_lstsize` | Counts the nodes in the list. |
-| `ft_lstlast` | Returns the last node. |
-| `ft_lstdelone` | Frees one node and its content using `del`. |
-| `ft_lstclear` | Frees a node and all its successors, then sets the list pointer to NULL. |
-| `ft_lstiter` | Applies a function to the content of each node. |
-| `ft_lstmap` | Creates a new list by applying a function to each node's content. |
+| `ft_lstnew` 
+| `ft_lstadd_front` 
+| `ft_lstadd_back` 
+| `ft_lstsize` 
+| `ft_lstlast` 
+| `ft_lstdelone` 
+| `ft_lstclear`
+| `ft_lstiter`
+| `ft_lstmap`
 
 ## Instructions
-
-### Requirements
-
-- A C compiler (`cc`)
-- `make`
-- `ar`
-
-### Compilation
 
 From the root of the repository:
 
@@ -81,23 +73,18 @@ From the root of the repository:
 make        # builds libft.a
 make clean  # removes object files
 make fclean # removes object files and libft.a
-make re     # rebuilds everything from scratch
+make re     # rebuilds everything
 ```
 
-All files are compiled with `-Wall -Wextra -Werror`.
+All files are compiled with -Wall -Wextra -Werror flags
 
 ### Usage
 
-Include the header in your code:
 
-```c
-#include "libft.h"
-```
-
-Then compile your program and link it with the library:
+To create the library (libft.a):
 
 ```bash
-cc -Wall -Wextra -Werror main.c -L. -lft -o my_program
+make
 ```
 
 ## Resources
