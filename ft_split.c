@@ -1,4 +1,16 @@
-#include "libft.h"
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_split.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/06 14:04:11 by baantoin          #+#    #+#             */
+/*   Updated: 2026/11/18 10:30:30 by baantoin         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include <stdlib.h>
 
 static int	ft_count_words(const char *s, char c)
 {
@@ -101,3 +113,20 @@ char	**ft_split(char const *s, char c)
 	ft_fill_tab(tab, s, c);
 	return (tab);
 }
+
+/* #include <stdio.h>
+
+int	main(void)
+{
+	char **tab;
+	int i;
+
+	tab = ft_split("   dqd yqudq yudq dqw dzjsid mzo dqw  ", 'd');
+	i = 0;
+	while (tab[i])
+	{
+		printf("tab[%d] = {%s}\n", i, tab[i]);
+		i++;
+	}
+	return (0);
+} */

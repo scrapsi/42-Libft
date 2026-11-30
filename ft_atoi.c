@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_atoi.c                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
+/*   Updated: 2026/11/18 10:06:05 by baantoin         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 static int	isspace3(char c)
 {
 	if ((c >= 9 && c <= 13) || (c == ' '))
@@ -5,12 +17,15 @@ static int	isspace3(char c)
 	return (0);
 }
 
-static int	ft_check_ull(unsigned long long nb, int sign)
+static int	ft_check_ull(unsigned long long nb, int digit, int sign)
 {
-	if (nb > 9223372036854775807ULL && sign == 1)
+	unsigned long long	limit;
+
+	limit = 9223372036854775807ULL;
+	if (sign == -1)
+		limit = 9223372036854775808ULL;
+	if (nb > (limit - digit) / 10)
 		return (-1);
-	if (nb > 9223372036854775808ULL && sign == -1)
-		return (0);
 	return (0);
 }
 
@@ -23,20 +38,54 @@ int	ft_atoi(const char *nptr)
 	i = 0;
 	sign = 1;
 	result = 0;
-	while (isspace3(nptr[i]) == 1)
+	while (isspace3(nptr[i]))
 		i++;
+	if (nptr[i] == '-')
+		sign = -1;
 	if (nptr[i] == '-' || nptr[i] == '+')
-	{
-		if (nptr[i] == '-')
-			sign = -sign;
 		i++;
-	}
 	while (nptr[i] >= '0' && nptr[i] <= '9')
 	{
+		if (ft_check_ull(result, nptr[i] - '0', sign) == -1)
+		{
+			if (sign == 1)
+				return (-1);
+			return (0);
+		}
 		result = result * 10 + (nptr[i] - '0');
-		if (ft_check_ull(result, sign) == -1 || ft_check_ull(result, sign) == 1)
-			return (ft_check_ull(result, sign));
 		i++;
 	}
-	return ((result * sign));
+	return ((int)(result * sign));
 }
+
+/* #include <stdio.h>
+#include <stdlib.h>
+
+int	main(void)
+{
+	printf("ft_atoi(\"123\")       : {%d}\n", ft_atoi("123"));
+	printf("atoi(\"123\")          : {%d}\n\n", atoi("123"));
+
+	printf("ft_atoi(\"-123\")      : {%d}\n", ft_atoi("-123"));
+	printf("atoi(\"-123\")         : {%d}\n\n", atoi("-123"));
+
+	printf("ft_atoi(\"+123\")      : {%d}\n", ft_atoi("+123"));
+	printf("atoi(\"+123\")         : {%d}\n\n", atoi("+123"));
+
+	printf("ft_atoi(\"   42\")     : {%d}\n", ft_atoi("   42"));
+	printf("atoi(\"   42\")        : {%d}\n\n", atoi("   42"));
+
+	printf("ft_atoi(\"+-42\")      : {%d}\n", ft_atoi("+-42"));
+	printf("atoi(\"+-42\")         : {%d}\n\n", atoi("+-42"));
+
+	printf("ft_atoi(\"\")          : {%d}\n", ft_atoi(""));
+	printf("atoi(\"\")             : {%d}\n\n", atoi(""));
+
+	printf("ft_atoi(\"2147483647\"): {%d}\n", ft_atoi("2147483647"));
+	printf("atoi(\"2147483647\")   : {%d}\n\n", atoi("2147483647"));
+
+	printf("ft_atoi(\"-2147483648\"): {%d}\n", ft_atoi("-2147483648"));
+	printf("atoi(\"-2147483648\")   : {%d}\n", atoi("-2147483648"));
+
+	return (0);
+} */

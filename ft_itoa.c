@@ -1,4 +1,16 @@
-#include "libft.h"
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_itoa.c                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/09 12:23:38 by baantoin          #+#    #+#             */
+/*   Updated: 2026/11/18 10:53:14 by baantoin         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include <stdlib.h>
 
 static int	ft_get_int_len(long n)
 {
@@ -22,26 +34,44 @@ char	*ft_itoa(int n)
 {
 	char	*str;
 	int		len;
-	long	long_n;
+	long	l_n;
 
-	long_n = n;
-	len = ft_get_int_len(long_n);
+	l_n = n;
+	len = ft_get_int_len(l_n);
 	str = malloc(sizeof(char) * (len + 1));
 	if (str == NULL)
 		return (NULL);
 	str[len] = '\0';
-	if (long_n < 0)
+	if (l_n == 0)
+		str[0] = '0';
+	if (l_n < 0)
 	{
 		str[0] = '-';
-		long_n = -long_n;
+		l_n = -l_n;
 	}
-	if (long_n == 0)
-		str[0] = '0';
-	while (long_n > 0)
+	while (l_n > 0)
 	{
 		len--;
-		str[len] = (long_n % 10) + '0';
-		long_n = long_n / 10;
+		str[len] = (l_n % 10) + '0';
+		l_n = l_n / 10;
 	}
 	return (str);
 }
+
+/* #include <stdio.h>
+
+int	main(void)
+{
+	printf("size : {%d} : ", ft_get_int_len(-42));
+	printf("{%s}\n", ft_itoa(-42));
+	printf("size : {%d} : ", ft_get_int_len(0));
+	printf("{%s}\n", ft_itoa(0));
+	printf("size : {%d} : ", ft_get_int_len(42));
+	printf("{%s}\n", ft_itoa(42));
+	printf("size : {%d} : ", ft_get_int_len(-2147483648));
+	printf("{%s}\n", ft_itoa(-2147483648));
+	printf("size : {%d} : ", ft_get_int_len(2147483647));
+	printf("{%s}\n", ft_itoa(2147483647));
+
+	return (0);
+} */
