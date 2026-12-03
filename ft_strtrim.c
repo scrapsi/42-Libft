@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 17:22:13 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/18 10:48:47 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:57:36 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,33 +52,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 	trim[i] = '\0';
 	return (trim);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	char *s1;
-
-	s1 = ft_strtrim("xxhelloxx", "x");
-	printf("ft_strtrim(xxhelloxx, x)           : {%s}\n\n", s1);
-
-	s1 = ft_strtrim("xxhelloxxworldxx", "x");
-	printf("ft_strtrim(xxhelloxxworldxx, x)    : {%s}\n\n", s1);
-
-	s1 = ft_strtrim("  hello world  ", " ");
-	printf("ft_strtrim(  hello world  , space) : {%s}\n\n", s1);
-
-	s1 = ft_strtrim("xxxx", "x");
-	printf("ft_strtrim(xxxx, x)                : {%s}\n\n", s1);
-
-	s1 = ft_strtrim("", "x");
-	printf("ft_strtrim(, x)                    : {%s}\n\n", s1);
-
-	s1 = ft_strtrim("hello", "");
-	printf("ft_strtrim(hello, )                : {%s}\n\n", s1);
-
-	s1 = ft_strtrim("abcba", "ab");
-	printf("ft_strtrim(abcba, ab)              : {%s}\n", s1);
-
-	return (0);
-} */

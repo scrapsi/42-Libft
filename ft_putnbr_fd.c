@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:21:42 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/17 11:12:20 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:58:15 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,18 +26,3 @@ void	ft_putnbr_fd(int n, int fd)
 		ft_putnbr_fd(l_n / 10, fd);
 	ft_putchar_fd((l_n % 10) + 48, fd);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	ft_putnbr_fd(42, 1);
-	printf("\n");
-
-	ft_putnbr_fd(-42, 1);
-	printf("\n");
-
-	ft_putnbr_fd(0, 1);
-
-	return (0);
-} */

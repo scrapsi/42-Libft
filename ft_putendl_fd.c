@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:20:12 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/18 13:37:30 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:59:34 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,12 +19,3 @@ void	ft_putendl_fd(char *s, int fd)
 	ft_putstr_fd(s, fd);
 	ft_putchar_fd('\n', fd);
 }
-
-/* int main (void)
-{
-	ft_putendl_fd("Hello, World!\n", 1);
-
-	ft_putendl_fd(" ", 1);
-
-	return (0);
-} */

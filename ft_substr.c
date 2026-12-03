@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/05 08:23:25 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/18 13:42:56 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:57:29 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,31 +30,3 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 	ft_strlcpy(str, s + start, len + 1);
 	return (str);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	char *str;
-	char *result;
-
-	str = "Hello, World!";
-
-	result = ft_substr(str, 1, 2);
-	printf("ft_substr(Hello, World!, 1, 2)   : {%s}\n\n", result);
-	free(result);
-
-	result = ft_substr(str, 0, 100);
-	printf("ft_substr(Hello, World!, 0, 100) : {%s}\n\n", result);
-	free(result);
-
-	result = ft_substr(str, 8, 100);
-	printf("ft_substr(Hello, World!, 8, 100) : {%s}\n\n", result);
-	free(result);
-
-	result = ft_substr(str, 3, 0);
-	printf("ft_substr(Hello, World!, 3, 0)   : {%s}\n", result);
-	free(result);
-
-	return (0);
-} */

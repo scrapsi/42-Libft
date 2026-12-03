@@ -29,25 +29,3 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	}
 	return (0);
 }
-
-/* #include <stdio.h>
-#include <string.h>
-
-int	main(void)
-{
-	char *src1;
-	char *src2;
-
-	src1 = "Hello, World!";
-	src2 = "Hello Zorld !";
-	printf("ft_memcmp(src1, src2, 10) : {%d}\n", ft_memcmp(src1, src2, 10));
-	printf("memcmp(src1, src2, 10)    : {%d}\n\n", memcmp(src1, src2, 10));
-
-	printf("ft_memcmp(src1, src1, 5)  : {%d}\n", ft_memcmp(src1, src1, 5));
-	printf("memcmp(src1, src1, 5)     : {%d}\n\n", memcmp(src1, src1, 5));
-
-	printf("ft_memcmp(src1, src2, 0)  : {%d}\n", ft_memcmp(src1, src2, 0));
-	printf("memcmp(src1, src2, 0)     : {%d}\n", memcmp(src1, src2, 0));
-
-	return (0);
-} */

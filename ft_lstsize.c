@@ -24,16 +24,3 @@ unsigned int	ft_lstsize(t_list *lst)
 	}
 	return (size);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	t_list *head;
-
-	head = NULL;
-	ft_lstadd_front(&head, ft_lstnew("A"));
-	ft_lstadd_front(&head, ft_lstnew("B"));
-	ft_lstadd_front(&head, ft_lstnew("C"));
-	printf("list size : {%d} nodes", ft_lstsize(head));
-} */

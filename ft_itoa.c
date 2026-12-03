@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 12:23:38 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/18 10:53:14 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:55:40 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,21 +57,3 @@ char	*ft_itoa(int n)
 	}
 	return (str);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	printf("size : {%d} : ", ft_get_int_len(-42));
-	printf("{%s}\n", ft_itoa(-42));
-	printf("size : {%d} : ", ft_get_int_len(0));
-	printf("{%s}\n", ft_itoa(0));
-	printf("size : {%d} : ", ft_get_int_len(42));
-	printf("{%s}\n", ft_itoa(42));
-	printf("size : {%d} : ", ft_get_int_len(-2147483648));
-	printf("{%s}\n", ft_itoa(-2147483648));
-	printf("size : {%d} : ", ft_get_int_len(2147483647));
-	printf("{%s}\n", ft_itoa(2147483647));
-
-	return (0);
-} */

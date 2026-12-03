@@ -23,18 +23,3 @@ t_list	*ft_lstlast(t_list *lst)
 		node = node->next;
 	return (node);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	t_list *head;
-	t_list *last;
-
-	head = NULL;
-	last = ft_lstlast(head);
-	printf("last %p\n", (void *)last);
-	ft_lstadd_front(&head, ft_lstnew("A"));
-	last = ft_lstlast(head);
-	printf("last %p", (void *)last);
-} */

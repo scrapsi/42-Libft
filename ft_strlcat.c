@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:33:23 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/21 12:53:07 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:58:52 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,21 +37,3 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[l_dst + i] = '\0';
 	return (l_dst + l_src);
 }
-
-/* #include <bsd/string.h>
-#include <stdio.h>
-
-int	main(void)
-{
-	char dst[100] = "d";
-	const char src[100] = "";
-	char dst2[100] = "d";
-	const char src2[100] = "";
-
-	printf("ft_strlcat   : {%zu}, dest :{%s}\n\n", ft_strlcat(dst, src, 10),
-		dst2);
-	printf("strlcat      : {%zu}, dest :{%s}\n\n", strlcat(dst2, src2, 10),
-		dst);
-
-	return (0);
-} */

@@ -6,7 +6,7 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:18:10 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/18 13:38:33 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:59:32 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,3 @@ void	ft_putstr_fd(char *s, int fd)
 		return ;
 	write(fd, s, ft_strlen((const char *)s));
 }
-
-/* int main (void)
-{
-	ft_putstr_fd("Hello, World!\n", 1);
-
-	ft_putstr_fd(" ", 1);
-
-	return (0);
-} */
