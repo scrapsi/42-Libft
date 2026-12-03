@@ -6,11 +6,11 @@
 /*   By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 14:23:37 by baantoin          #+#    #+#             */
-/*   Updated: 2026/11/18 10:06:05 by baantoin         ###   ########.fr       */
+/*   Updated: 2026/12/03 10:53:52 by baantoin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-static int	isspace3(char c)
+static int	ft_isspace3(char c)
 {
 	if ((c >= 9 && c <= 13) || (c == ' '))
 		return (1);
@@ -38,7 +38,7 @@ int	ft_atoi(const char *nptr)
 	i = 0;
 	sign = 1;
 	result = 0;
-	while (isspace3(nptr[i]))
+	while (ft_isspace3(nptr[i]))
 		i++;
 	if (nptr[i] == '-')
 		sign = -1;
